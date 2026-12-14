@@ -1,1 +1,635 @@
-<!DOCTYPE html><!--wUm6fnaFVytgyDEnyqEBY--><html lang="ru"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="preload" href="/_next/static/media/1a099d89ee94ee96-s.p.f6ed4c33.woff2" as="font" crossorigin="" type="font/woff2"/><link rel="preload" href="/_next/static/media/fba5a26ea33df6a3-s.p.1bbdebe6.woff2" as="font" crossorigin="" type="font/woff2"/><link rel="stylesheet" href="/_next/static/chunks/004eeeb12aea8e8e.css" data-precedence="next"/><link rel="stylesheet" href="/_next/static/chunks/0909221d54ad7179.css" data-precedence="next"/><link rel="preload" as="script" fetchPriority="low" href="/_next/static/chunks/c3f7c53421ff9a6f.js"/><script src="/_next/static/chunks/771dedee3f5e1621.js" async=""></script><script src="/_next/static/chunks/38e4f1023cd4d0e8.js" async=""></script><script src="/_next/static/chunks/turbopack-3743c8883a96d4f8.js" async=""></script><script src="/_next/static/chunks/3abc4af3b2381e77.js" async=""></script><script src="/_next/static/chunks/2f236954d6a65e12.js" async=""></script><script src="/_next/static/chunks/f91eee9619b4b761.js" async=""></script><meta name="next-size-adjust" content=""/><meta name="theme-color" content="#0B0D10"/><meta name="color-scheme" content="dark"/><title>KovikMC — Лаунчер Minecraft</title><meta name="description" content="KovikMC — изолированные сборки, удобное управление модами, офлайн- и Kovik-аккаунты, скины и совместная игра через P2P. Один лаунчер — всё под контролем."/><meta name="application-name" content="KovikMC"/><meta name="author" content="KovikMC Team"/><meta name="keywords" content="KovikMC,Minecraft launcher,лаунчер Minecraft,Minecraft,P2P,моды,Forge,Fabric,Quilt,Yggdrasil,open source"/><meta name="creator" content="KovikMC Team"/><meta name="robots" content="index, follow"/><meta property="og:title" content="KovikMC — Лаунчер Minecraft"/><meta property="og:description" content="Изолированные сборки, удобное управление модами, офлайн- и Kovik-аккаунты, скины и совместная игра через P2P. Один лаунчер — всё под контролем."/><meta property="og:url" content="https://kovikmc.github.io/"/><meta property="og:site_name" content="KovikMC"/><meta property="og:locale" content="ru_RU"/><meta property="og:locale:alternate" content="en_US"/><meta property="og:type" content="website"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="KovikMC — Minecraft Launcher"/><meta name="twitter:description" content="Isolated builds, easy mod management, offline and Kovik accounts, skins, and P2P co-op."/><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=&#x27;http://www.w3.org/2000/svg&#x27; viewBox=&#x27;0 0 40 40&#x27;%3E%3Cdefs%3E%3ClinearGradient id=&#x27;bg&#x27; x1=&#x27;0&#x27; y1=&#x27;0&#x27; x2=&#x27;1&#x27; y2=&#x27;1&#x27;%3E%3Cstop offset=&#x27;0&#x27; stop-color=&#x27;%231E2227&#x27;/%3E%3Cstop offset=&#x27;0.5&#x27; stop-color=&#x27;%2314171A&#x27;/%3E%3Cstop offset=&#x27;1&#x27; stop-color=&#x27;%230D0F12&#x27;/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width=&#x27;40&#x27; height=&#x27;40&#x27; rx=&#x27;6&#x27; fill=&#x27;url(%23bg)&#x27;/%3E%3Cg stroke-width=&#x27;4.2&#x27; stroke-linecap=&#x27;round&#x27; fill=&#x27;none&#x27;%3E%3Cline x1=&#x27;13&#x27; y1=&#x27;9&#x27; x2=&#x27;13&#x27; y2=&#x27;31&#x27; stroke=&#x27;%23F5F6F7&#x27;/%3E%3Cline x1=&#x27;20.5&#x27; y1=&#x27;20&#x27; x2=&#x27;31&#x27; y2=&#x27;9&#x27; stroke=&#x27;%231DBE76&#x27;/%3E%3Cline x1=&#x27;20.5&#x27; y1=&#x27;20&#x27; x2=&#x27;32&#x27; y2=&#x27;31&#x27; stroke=&#x27;%23F5F6F7&#x27;/%3E%3C/g%3E%3C/svg%3E" type="image/svg+xml"/><script src="/_next/static/chunks/a6dad97d9634a72d.js" noModule=""></script></head><body class="plus_jakarta_sans_93a0287b-module__SQn-Aq__variable font-sans antialiased bg-background text-foreground min-h-screen flex flex-col"><div hidden=""><!--$--><!--/$--></div><header class="sticky top-0 z-50 transition-all duration-300 bg-transparent"><div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8"><div class="flex h-16 sm:h-18 items-center justify-between gap-4"><a href="#hero" class="flex items-center transition-opacity hover:opacity-90" aria-label="KovikMC"><div class="flex items-center gap-2.5"><span class="relative grid place-items-center rounded-[15%] overflow-hidden" style="width:36px;height:36px;background:linear-gradient(160deg, #1E2227 0%, #14171A 50%, #0D0F12 100%);box-shadow:inset 0 1px 0 rgba(255,255,255,0.06), 0 6px 18px -8px rgba(0,0,0,0.7)" aria-hidden="true"><svg width="36" height="36" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg"><line x1="13" y1="9" x2="13" y2="31" stroke="#F5F6F7" stroke-width="4.2" stroke-linecap="round"></line><line x1="20.5" y1="20" x2="31" y2="9" stroke="#1DBE76" stroke-width="4.2" stroke-linecap="round"></line><line x1="20.5" y1="20" x2="32" y2="31" stroke="#F5F6F7" stroke-width="4.2" stroke-linecap="round"></line></svg></span><div class="flex items-center gap-2.5"><span class="font-extrabold tracking-tight text-ink text-lg">Kovik<span class="text-emerald">MC</span></span></div></div></a><nav class="hidden md:flex items-center gap-1" aria-label="Primary"><a href="#" class="inline-flex items-center gap-2 rounded-full px-3 py-1.5 text-sm font-medium text-ink-muted hover:text-ink transition-colors hover:bg-white/5"><span>Скачать</span></a><a href="#" class="inline-flex items-center gap-2 rounded-full px-3 py-1.5 text-sm font-medium text-ink-muted hover:text-ink transition-colors hover:bg-white/5"><span>Возможности</span></a><a href="https://discord.gg/hUWXHNUZTQ" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-full px-3 py-1.5 text-sm font-medium text-ink-muted hover:text-ink transition-colors hover:bg-white/5"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" class="h-3.5 w-3.5"><path d="M20.317 4.369a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.211.375-.444.864-.608 1.249a18.27 18.27 0 0 0-5.487 0 12.6 12.6 0 0 0-.617-1.25.077.077 0 0 0-.079-.036A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.1 13.1 0 0 1-1.872-.892.077.077 0 0 1-.008-.128c.126-.094.252-.192.372-.291a.074.074 0 0 1 .078-.01c3.927 1.793 8.18 1.793 12.061 0a.074.074 0 0 1 .079.009c.12.099.246.198.373.292a.077.077 0 0 1-.006.127 12.3 12.3 0 0 1-1.873.891.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.84 19.84 0 0 0 6.002-3.03.077.077 0 0 0 .032-.056c.5-5.177-.838-9.673-3.549-13.66a.06.06 0 0 0-.031-.028zM8.02 15.331c-1.182 0-2.157-1.085-2.157-2.419 0-1.333.956-2.418 2.157-2.418 1.21 0 2.176 1.094 2.157 2.418 0 1.334-.956 2.419-2.157 2.419zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.418 2.157-2.418 1.21 0 2.176 1.094 2.157 2.418 0 1.334-.946 2.419-2.157 2.419z"></path></svg><span>Наш Discord</span></a><a href="https://github.com/kovikmc/KovikMC" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-full px-3 py-1.5 text-sm font-medium text-ink-muted hover:text-ink transition-colors hover:bg-white/5"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" class="h-3.5 w-3.5"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.382 1.236-3.22-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.838 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222 0 1.606-.014 2.898-.014 3.293 0 .322.216.694.825.576C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"></path></svg><span>GitHub</span></a></nav><div class="hidden md:flex items-center gap-3"><div class="inline-flex items-center rounded-full bg-[#0E1117] ring-1 ring-[#252A34] p-0.5 select-none" role="group" aria-label="Language"><button type="button" aria-pressed="true" class="relative rounded-full font-semibold uppercase tracking-wider transition-colors duration-200 text-[11px] px-2.5 py-1 text-[#06140B] bg-emerald shadow-[0_0_0_1px_rgba(34,197,94,0.5),0_6px_18px_-8px_rgba(34,197,94,0.7)]">ru</button><button type="button" aria-pressed="false" class="relative rounded-full font-semibold uppercase tracking-wider transition-colors duration-200 text-[11px] px-2.5 py-1 text-ink-muted hover:text-ink">en</button></div><a href="#download" class="inline-flex items-center gap-2 rounded-full bg-emerald px-4 py-2 text-sm font-semibold text-[#06140B] transition-all hover:bg-[#16A34A] hover:shadow-[0_0_22px_-4px_rgba(34,197,94,0.6)]">Скачать</a></div><button type="button" class="md:hidden inline-flex items-center justify-center h-10 w-10 rounded-lg ring-1 ring-[#252A34] bg-[#0E1117] text-ink hover:text-emerald transition-colors" aria-expanded="false" aria-controls="mobile-nav" aria-label="Меню"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu h-5 w-5" aria-hidden="true"><path d="M4 12h16"></path><path d="M4 18h16"></path><path d="M4 6h16"></path></svg></button></div></div><div id="mobile-nav" class="md:hidden overflow-hidden transition-[max-height,opacity] duration-300 ease-out glass border-b border-[#1c2029] max-h-0 opacity-0 pointer-events-none"><div class="px-4 sm:px-6 py-4 flex flex-col gap-1"><a href="#" class="flex items-center gap-3 rounded-xl px-3 py-3 text-base font-medium text-ink hover:bg-white/5 hover:text-emerald transition-colors"><span>Скачать</span></a><a href="#" class="flex items-center gap-3 rounded-xl px-3 py-3 text-base font-medium text-ink hover:bg-white/5 hover:text-emerald transition-colors"><span>Возможности</span></a><a href="https://discord.gg/hUWXHNUZTQ" target="_blank" rel="noopener noreferrer" class="flex items-center gap-3 rounded-xl px-3 py-3 text-base font-medium text-ink hover:bg-white/5 hover:text-emerald transition-colors"><span class="grid place-items-center h-8 w-8 rounded-lg bg-[#0E1117] ring-1 ring-[#252A34]"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" class="h-4 w-4"><path d="M20.317 4.369a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.211.375-.444.864-.608 1.249a18.27 18.27 0 0 0-5.487 0 12.6 12.6 0 0 0-.617-1.25.077.077 0 0 0-.079-.036A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.1 13.1 0 0 1-1.872-.892.077.077 0 0 1-.008-.128c.126-.094.252-.192.372-.291a.074.074 0 0 1 .078-.01c3.927 1.793 8.18 1.793 12.061 0a.074.074 0 0 1 .079.009c.12.099.246.198.373.292a.077.077 0 0 1-.006.127 12.3 12.3 0 0 1-1.873.891.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.84 19.84 0 0 0 6.002-3.03.077.077 0 0 0 .032-.056c.5-5.177-.838-9.673-3.549-13.66a.06.06 0 0 0-.031-.028zM8.02 15.331c-1.182 0-2.157-1.085-2.157-2.419 0-1.333.956-2.418 2.157-2.418 1.21 0 2.176 1.094 2.157 2.418 0 1.334-.956 2.419-2.157 2.419zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.418 2.157-2.418 1.21 0 2.176 1.094 2.157 2.418 0 1.334-.946 2.419-2.157 2.419z"></path></svg></span><span>Наш Discord</span></a><a href="https://github.com/kovikmc/KovikMC" target="_blank" rel="noopener noreferrer" class="flex items-center gap-3 rounded-xl px-3 py-3 text-base font-medium text-ink hover:bg-white/5 hover:text-emerald transition-colors"><span class="grid place-items-center h-8 w-8 rounded-lg bg-[#0E1117] ring-1 ring-[#252A34]"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" class="h-4 w-4"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.382 1.236-3.22-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.838 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222 0 1.606-.014 2.898-.014 3.293 0 .322.216.694.825.576C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"></path></svg></span><span>GitHub</span></a><div class="mt-3 flex items-center justify-between gap-4 pt-3 border-t border-[#1c2029]"><div class="inline-flex items-center rounded-full bg-[#0E1117] ring-1 ring-[#252A34] p-0.5 select-none" role="group" aria-label="Language"><button type="button" aria-pressed="true" class="relative rounded-full font-semibold uppercase tracking-wider transition-colors duration-200 text-[11px] px-2.5 py-1 text-[#06140B] bg-emerald shadow-[0_0_0_1px_rgba(34,197,94,0.5),0_6px_18px_-8px_rgba(34,197,94,0.7)]">ru</button><button type="button" aria-pressed="false" class="relative rounded-full font-semibold uppercase tracking-wider transition-colors duration-200 text-[11px] px-2.5 py-1 text-ink-muted hover:text-ink">en</button></div><a href="#download" class="inline-flex items-center gap-2 rounded-full bg-emerald px-4 py-2 text-sm font-semibold text-[#06140B]">Скачать</a></div></div></div></header><main class="flex-1 flex flex-col"><section id="hero" class="relative pt-10 sm:pt-16 lg:pt-20 pb-16 lg:pb-24 overflow-hidden"><div aria-hidden="true" class="absolute inset-0 -z-10"><div class="absolute inset-0 grid-bg grid-bg-anim mask-fade-b opacity-50"></div><div class="absolute -top-40 left-1/2 -translate-x-1/2 h-[420px] w-[820px] rounded-full blur-3xl opacity-40" style="background:radial-gradient(closest-side, rgba(34,197,94,0.18), transparent 70%)"></div><div class="absolute top-1/3 -left-32 h-[360px] w-[360px] rounded-full blur-3xl opacity-30" style="background:radial-gradient(closest-side, rgba(124,58,236,0.18), transparent 70%)"></div><div class="absolute bottom-0 right-0 h-[300px] w-[420px] rounded-full blur-3xl opacity-20" style="background:radial-gradient(closest-side, rgba(59,130,246,0.22), transparent 70%)"></div></div><div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8"><div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center"><div class="lg:col-span-6 flex flex-col gap-6 lg:gap-7"><div class="reveal-in" style="animation-delay:60ms"><span class="inline-flex items-center gap-2 rounded-full px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.18em]" style="background:#0B1F16;border:1px solid #2E7D5B;color:#6EE7A0">СКОРО РЕЛИЗ</span></div><h1 class="reveal-in text-4xl sm:text-5xl lg:text-[3.4rem] font-extrabold leading-[1.05] tracking-tight text-ink" style="animation-delay:120ms">Запускай Minecraft с друзьями — без возни и настроек.</h1><p class="reveal-in text-base sm:text-lg text-ink-muted leading-relaxed max-w-2xl" style="animation-delay:180ms">Изолированные сборки, удобное управление модами, офлайн- и Kovik-аккаунты, скины и совместная игра через P2P. Один лаунчер — всё под контролем.</p><div class="reveal-in flex flex-wrap items-center gap-3 pt-1" style="animation-delay:240ms"><button type="button" class="group inline-flex items-center gap-2 rounded-full bg-emerald px-5 py-3 text-sm font-semibold text-[#06140B] transition-all hover:bg-[#16A34A] hover:shadow-[0_0_28px_-6px_rgba(34,197,94,0.8)] hover:-translate-y-0.5"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-down h-4 w-4 transition-transform group-hover:translate-y-0.5" aria-hidden="true"><path d="M12 5v14"></path><path d="m19 12-7 7-7-7"></path></svg>Скачать KovikMC</button><a href="https://discord.gg/hUWXHNUZTQ" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-full bg-[#0E1117] ring-1 ring-[#252A34] px-5 py-3 text-sm font-semibold text-ink transition-all hover:text-ink hover:ring-emerald/40 hover:-translate-y-0.5"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" class="h-4 w-4 text-[#5865F2]"><path d="M20.317 4.369a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.211.375-.444.864-.608 1.249a18.27 18.27 0 0 0-5.487 0 12.6 12.6 0 0 0-.617-1.25.077.077 0 0 0-.079-.036A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.1 13.1 0 0 1-1.872-.892.077.077 0 0 1-.008-.128c.126-.094.252-.192.372-.291a.074.074 0 0 1 .078-.01c3.927 1.793 8.18 1.793 12.061 0a.074.074 0 0 1 .079.009c.12.099.246.198.373.292a.077.077 0 0 1-.006.127 12.3 12.3 0 0 1-1.873.891.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.84 19.84 0 0 0 6.002-3.03.077.077 0 0 0 .032-.056c.5-5.177-.838-9.673-3.549-13.66a.06.06 0 0 0-.031-.028zM8.02 15.331c-1.182 0-2.157-1.085-2.157-2.419 0-1.333.956-2.418 2.157-2.418 1.21 0 2.176 1.094 2.157 2.418 0 1.334-.956 2.419-2.157 2.419zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.418 2.157-2.418 1.21 0 2.176 1.094 2.157 2.418 0 1.334-.946 2.419-2.157 2.419z"></path></svg>Наш Discord</a><a href="https://t.me/kovikmc" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-full bg-[#0E1117] ring-1 ring-[#252A34] px-5 py-3 text-sm font-semibold text-ink transition-all hover:text-ink hover:ring-emerald/40 hover:-translate-y-0.5"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" class="h-4 w-4" style="color:#229ED9"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.96 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.173-.18 3.025-2.771 3.08-3.005.008-.028.011-.132-.066-.187s-.177-.037-.252-.022c-.107.024-1.797 1.14-5.071 3.345-.48.33-.914.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.79.027-.218.392-.438 1.095-.665 4.291-1.868 7.153-3.1 8.586-3.686.409-.167 1.515-.554 1.94-.577z"></path></svg>Поддержка</a><a href="https://github.com/kovikmc/KovikMC" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-full bg-[#0E1117] ring-1 ring-[#252A34] px-5 py-3 text-sm font-semibold text-ink transition-all hover:text-ink hover:ring-emerald/40 hover:-translate-y-0.5"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" class="h-4 w-4 text-ink"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.382 1.236-3.22-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.838 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222 0 1.606-.014 2.898-.014 3.293 0 .322.216.694.825.576C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"></path></svg>GitHub</a></div><div class="reveal-in mt-1 inline-flex items-center gap-2.5 rounded-xl bg-[#0E1117] ring-1 ring-violet/25 px-4 py-2.5 text-[13px] text-ink-muted" style="animation-delay:280ms"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-calendar-clock h-4 w-4 text-violet shrink-0" aria-hidden="true"><path d="M16 14v2.2l1.6 1"></path><path d="M16 2v4"></path><path d="M21 7.5V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h3.5"></path><path d="M3 10h5"></path><path d="M8 2v4"></path><circle cx="16" cy="16" r="6"></circle></svg><span>Первый публичный билд — до 20 декабря 2026</span></div></div><div class="lg:col-span-6 reveal-in" style="animation-delay:240ms"><div class="relative w-full max-w-[580px] mx-auto select-none" data-launcher="true"><div aria-hidden="true" class="absolute -inset-6 -z-10 blur-2xl opacity-60" style="background:radial-gradient(60% 50% at 70% 20%, rgba(29,190,118,0.16), transparent 70%), radial-gradient(50% 50% at 20% 80%, rgba(124,58,236,0.14), transparent 70%)"></div><div class="rounded-2xl overflow-hidden ring-1 ring-[#252A34] bg-[#0D0D0F]" style="box-shadow:0 40px 80px -30px rgba(0,0,0,0.7), 0 0 0 1px rgba(255,255,255,0.02), 0 0 60px -10px rgba(29,190,118,0.12)"><div class="flex items-center justify-between h-9 px-3 bg-[#0A0A0A] border-b border-[#2A2A2E]"><div class="flex items-center gap-2"><span class="relative grid place-items-center rounded-[15%] overflow-hidden" style="width:18px;height:18px;background:linear-gradient(160deg, #1E2227 0%, #14171A 50%, #0D0F12 100%);box-shadow:inset 0 1px 0 rgba(255,255,255,0.06), 0 6px 18px -8px rgba(0,0,0,0.7)" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg"><line x1="13" y1="9" x2="13" y2="31" stroke="#F5F6F7" stroke-width="4.2" stroke-linecap="round"></line><line x1="20.5" y1="20" x2="31" y2="9" stroke="#1DBE76" stroke-width="4.2" stroke-linecap="round"></line><line x1="20.5" y1="20" x2="32" y2="31" stroke="#F5F6F7" stroke-width="4.2" stroke-linecap="round"></line></svg></span><span class="text-[13px] font-bold text-ink leading-none">KovikMC</span></div><div class="flex items-center gap-0.5"><button type="button" aria-label="minimize" class="grid place-items-center h-7 w-8 rounded text-ink-faint hover:text-ink hover:bg-white/5 transition-colors"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-minus h-3.5 w-3.5" aria-hidden="true"><path d="M5 12h14"></path></svg></button><button type="button" aria-label="close" class="grid place-items-center h-7 w-8 rounded text-ink-faint hover:text-white hover:bg-[#E5484D] transition-colors"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x h-3.5 w-3.5" aria-hidden="true"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg></button></div></div><div class="flex h-[440px]"><aside class="w-[200px] shrink-0 bg-[#161618] border-r border-[#26262A] flex flex-col"><div class="px-4 pt-4 pb-2 text-[11px] font-semibold uppercase tracking-[0.18em] text-ink-faint">МЕНЮ</div><nav class="flex flex-col gap-1 px-2.5"><button type="button" class="group flex items-center gap-2.5 rounded-lg px-2.5 py-2 text-left transition-all bg-[#1F1B33] text-[#8B7BE8]"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-play h-4 w-4 shrink-0 text-[#8B7BE8]" aria-hidden="true"><polygon points="6 3 20 12 6 21 6 3"></polygon></svg><span class="text-[13px] font-medium truncate">Играть</span></button><button type="button" class="group flex items-center gap-2.5 rounded-lg px-2.5 py-2 text-left transition-all text-[#B0B0B5] hover:text-ink hover:bg-white/5"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-package h-4 w-4 shrink-0 text-ink-faint group-hover:text-ink-muted" aria-hidden="true"><path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z"></path><path d="M12 22V12"></path><polyline points="3.29 7 12 12 20.71 7"></polyline><path d="m7.5 4.27 9 5.15"></path></svg><span class="text-[13px] font-medium truncate">Моды</span></button><button type="button" class="group flex items-center gap-2.5 rounded-lg px-2.5 py-2 text-left transition-all text-[#B0B0B5] hover:text-ink hover:bg-white/5"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-user h-4 w-4 shrink-0 text-ink-faint group-hover:text-ink-muted" aria-hidden="true"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg><span class="text-[13px] font-medium truncate">Аккаунты</span></button><button type="button" class="group flex items-center gap-2.5 rounded-lg px-2.5 py-2 text-left transition-all text-[#B0B0B5] hover:text-ink hover:bg-white/5"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shirt h-4 w-4 shrink-0 text-ink-faint group-hover:text-ink-muted" aria-hidden="true"><path d="M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23z"></path></svg><span class="text-[13px] font-medium truncate">Скины</span></button><button type="button" class="group flex items-center gap-2.5 rounded-lg px-2.5 py-2 text-left transition-all text-[#B0B0B5] hover:text-ink hover:bg-white/5"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-users h-4 w-4 shrink-0 text-ink-faint group-hover:text-ink-muted" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><path d="M16 3.128a4 4 0 0 1 0 7.744"></path><path d="M22 21v-2a4 4 0 0 0-3-3.87"></path><circle cx="9" cy="7" r="4"></circle></svg><span class="text-[13px] font-medium truncate">Друзья / P2P</span></button><button type="button" disabled="" class="group flex items-center gap-2.5 rounded-lg px-2.5 py-2 text-left transition-all text-[#B0B0B5] opacity-60 cursor-not-allowed"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-settings h-4 w-4 shrink-0 text-ink-faint group-hover:text-ink-muted" aria-hidden="true"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"></path><circle cx="12" cy="12" r="3"></circle></svg><span class="text-[13px] font-medium truncate">Настройки</span></button></nav><div class="mt-auto p-3 border-t border-[#26262A]"><div class="flex items-center gap-2.5"><span class="grid place-items-center h-9 w-9 rounded-lg bg-[#2B2B2E] text-emerald shrink-0" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-question-mark h-5 w-5" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><path d="M12 17h.01"></path></svg></span><div class="min-w-0"><div class="text-[13px] font-semibold text-ink truncate leading-tight">Нет аккаунта</div><div class="text-[11px] text-ink-faint truncate leading-tight mt-0.5">—</div></div></div></div></aside><main class="flex-1 min-w-0 overflow-hidden bg-[#0D0D0F]"><div class="flex flex-col h-full"><div class="flex flex-wrap items-start justify-between gap-3 px-6 pt-6 pb-4"><div class="min-w-0 flex-1 basis-[140px]"><h2 class="text-[24px] font-bold text-ink tracking-tight leading-tight">Сборки</h2><p class="mt-1 text-[12px] text-ink-muted leading-snug">Управление изолированными профилями</p></div><div class="shrink-0 flex items-center gap-2 flex-wrap justify-end"><button type="button" class="inline-flex items-center gap-1.5 rounded-lg bg-emerald px-3 py-2 text-[13px] font-semibold text-white transition-all hover:bg-[#16A34A] hover:shadow-[0_0_18px_-4px_rgba(29,190,118,0.7)]"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus h-4 w-4" aria-hidden="true"><path d="M5 12h14"></path><path d="M12 5v14"></path></svg>+ Новая сборка</button></div></div><div class="flex-1 grid place-items-center px-6 pb-8"><div class="text-[15px] text-ink-faint text-center">Нет сборок</div></div></div></main></div></div></div></div></div></div></section><section id="features" class="relative py-20 lg:py-28"><div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8"><div class="reveal-init flex flex-col gap-3 items-center text-center" style="animation-delay:0ms"><span class="inline-flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.22em] text-emerald/90"><span class="h-1 w-1 rounded-full bg-emerald shadow-[0_0_8px_rgba(34,197,94,0.8)]"></span>Возможности</span><h2 class="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-ink">Всё, что нужно для удобной игры</h2><p class="text-base sm:text-lg text-ink-muted max-w-2xl leading-relaxed mx-auto">KovikMC берёт на себя рутину: изолированные профили, моды, аккаунты и сеть — чтобы вы просто запускали игру и играли с друзьями.</p></div><div class="mt-12 lg:mt-16 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5"><div class="reveal-init group relative rounded-2xl bg-[#161920] ring-1 ring-[#252A34] p-5 sm:p-6 transition-all duration-300 hover:-translate-y-1.5 hover:bg-[#1A1E27]" style="animation-delay:0ms"><div class="absolute inset-0 rounded-2xl ring-1 transition-opacity duration-300 opacity-0 group-hover:opacity-100 group-hover:ring-emerald/50" aria-hidden="true"></div><div class="relative inline-grid place-items-center h-12 w-12 rounded-xl ring-1 transition-all bg-emerald/10 ring-emerald/25"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-layers h-6 w-6 text-emerald" aria-hidden="true"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"></path><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"></path><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"></path></svg></div><h3 class="relative mt-4 text-lg font-bold text-ink tracking-tight">Изолированные сборки</h3><p class="relative mt-2 text-sm text-ink-muted leading-relaxed">Создавай отдельные профили под разные версии и модпаки, чтобы ничего не конфликтовало.</p></div><div class="reveal-init group relative rounded-2xl bg-[#161920] ring-1 ring-[#252A34] p-5 sm:p-6 transition-all duration-300 hover:-translate-y-1.5 hover:bg-[#1A1E27]" style="animation-delay:80ms"><div class="absolute inset-0 rounded-2xl ring-1 transition-opacity duration-300 opacity-0 group-hover:opacity-100 group-hover:ring-violet/50" aria-hidden="true"></div><div class="relative inline-grid place-items-center h-12 w-12 rounded-xl ring-1 transition-all bg-violet/10 ring-violet/25"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-package h-6 w-6 text-violet" aria-hidden="true"><path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z"></path><path d="M12 22V12"></path><polyline points="3.29 7 12 12 20.71 7"></polyline><path d="m7.5 4.27 9 5.15"></path></svg></div><h3 class="relative mt-4 text-lg font-bold text-ink tracking-tight">Моды и скины</h3><p class="relative mt-2 text-sm text-ink-muted leading-relaxed">Быстрый доступ к модам, кастомизация скинов и удобное управление профилями.</p></div><div class="reveal-init group relative rounded-2xl bg-[#161920] ring-1 ring-[#252A34] p-5 sm:p-6 transition-all duration-300 hover:-translate-y-1.5 hover:bg-[#1A1E27]" style="animation-delay:160ms"><div class="absolute inset-0 rounded-2xl ring-1 transition-opacity duration-300 opacity-0 group-hover:opacity-100 group-hover:ring-emerald/50" aria-hidden="true"></div><div class="relative inline-grid place-items-center h-12 w-12 rounded-xl ring-1 transition-all bg-emerald/10 ring-emerald/25"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shield-check h-6 w-6 text-emerald" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"></path><path d="m9 12 2 2 4-4"></path></svg></div><h3 class="relative mt-4 text-lg font-bold text-ink tracking-tight">Аккаунты и локальный Yggdrasil</h3><p class="relative mt-2 text-sm text-ink-muted leading-relaxed">Быстрый старт с офлайн-профилем или вход в аккаунт Kovik — без танцев с бубном.</p></div><div class="reveal-init group relative rounded-2xl bg-[#161920] ring-1 ring-[#252A34] p-5 sm:p-6 transition-all duration-300 hover:-translate-y-1.5 hover:bg-[#1A1E27]" style="animation-delay:240ms"><div class="absolute inset-0 rounded-2xl ring-1 transition-opacity duration-300 opacity-0 group-hover:opacity-100 group-hover:ring-violet/50" aria-hidden="true"></div><div class="relative inline-grid place-items-center h-12 w-12 rounded-xl ring-1 transition-all bg-violet/10 ring-violet/25"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-network h-6 w-6 text-violet" aria-hidden="true"><rect x="16" y="16" width="6" height="6" rx="1"></rect><rect x="2" y="16" width="6" height="6" rx="1"></rect><rect x="9" y="2" width="6" height="6" rx="1"></rect><path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3"></path><path d="M12 12V8"></path></svg></div><h3 class="relative mt-4 text-lg font-bold text-ink tracking-tight">Совместная игра через P2P</h3><p class="relative mt-2 text-sm text-ink-muted leading-relaxed">Создавай комнаты или заходи по коду, чтобы играть с друзьями напрямую без сторонних VPN.</p></div></div></div></section><section id="download" class="relative py-20 lg:py-28 bg-[#111318] border-y border-[#1c2029]"><div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8"><div class="reveal-init flex flex-col gap-3 items-center text-center" style="animation-delay:0ms"><span class="inline-flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.22em] text-emerald/90"><span class="h-1 w-1 rounded-full bg-emerald shadow-[0_0_8px_rgba(34,197,94,0.8)]"></span>Скачать</span><h2 class="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-ink">Скачать KovikMC</h2><p class="text-base sm:text-lg text-ink-muted max-w-2xl leading-relaxed mx-auto">Первый публичный билд выйдет до 20 декабря 2026. Windows уже доступна через GitHub Releases.</p></div><div class="reveal-init mt-10 mb-2 inline-flex items-center gap-2.5 rounded-xl bg-[#0E1117] ring-1 ring-violet/25 px-4 py-3 text-sm text-ink-muted" style="animation-delay:40ms"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-clock h-4 w-4 text-violet shrink-0" aria-hidden="true"><path d="M12 6v6l4 2"></path><circle cx="12" cy="12" r="10"></circle></svg><span class="font-medium text-ink">Первый публичный билд — до 20 декабря 2026</span></div><div class="mt-12 lg:mt-16 max-w-md mx-auto"><div class="reveal-init group relative rounded-2xl bg-[#161920] ring-1 ring-[#252A34] p-6 transition-all duration-300 hover:-translate-y-1.5 hover:ring-emerald/40 hover:shadow-[0_24px_60px_-24px_rgba(34,197,94,0.4)]" style="animation-delay:90ms"><div class="flex items-start justify-between"><span class="grid place-items-center h-12 w-12 rounded-xl bg-[#0B0D10] ring-1 ring-[#252A34] text-ink transition-colors group-hover:text-emerald group-hover:ring-emerald/30"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" class="h-6 w-6"><path d="M3 5.479l7.5-1.018v7.226H3V5.479zM3 18.521l7.5 1.018v-7.12H3v6.102zM11.5 4.32L21 3.04v8.248H11.5V4.32zM21 20.96v-8.196H11.5v9.346L21 20.96z"></path></svg></span></div><h3 class="mt-4 text-xl font-bold text-ink tracking-tight">Windows (x64)</h3><p class="mt-1 text-sm text-ink-muted">Windows 10 / 11</p><div class="mt-4 flex items-center gap-3 text-[12px] text-ink-faint"><span class="inline-flex items-center gap-1.5"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-hard-drive h-3.5 w-3.5" aria-hidden="true"><line x1="22" x2="2" y1="12" y2="12"></line><path d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"></path><line x1="6" x2="6.01" y1="16" y2="16"></line><line x1="10" x2="10.01" y1="16" y2="16"></line></svg>≈ 85 МБ</span><span class="text-ink-faint/50">·</span><span class="font-mono truncate max-w-[180px]">KovikMC-Setup-win-x64.exe</span></div><a href="https://github.com/kovikmc/KovikMC/releases/latest" target="_blank" rel="noopener noreferrer" class="mt-5 w-full inline-flex items-center justify-center gap-2 rounded-xl bg-emerald px-4 py-3 text-sm font-semibold text-[#06140B] transition-all hover:bg-[#16A34A] hover:shadow-[0_0_22px_-6px_rgba(34,197,94,0.7)]"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-download h-4 w-4" aria-hidden="true"><path d="M12 15V3"></path><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><path d="m7 10 5 5 5-5"></path></svg>Скачать</a></div></div></div></section><section id="community" class="relative py-20 lg:py-28"><div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8"><div class="reveal-init flex flex-col gap-3 items-center text-center" style="animation-delay:0ms"><span class="inline-flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.22em] text-emerald/90"><span class="h-1 w-1 rounded-full bg-emerald shadow-[0_0_8px_rgba(34,197,94,0.8)]"></span>Сообщество</span><h2 class="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-ink">Присоединяйся к игрокам KovikMC</h2><p class="text-base sm:text-lg text-ink-muted max-w-2xl leading-relaxed mx-auto">Новости, тиммейты для P2P-комнат, быстрая помощь и исходный код — всё в наших каналах.</p></div><div class="mt-12 lg:mt-16 grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6"><div class="reveal-init group relative overflow-hidden rounded-2xl bg-[#161920] ring-1 ring-[#252A34] p-7 transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_24px_60px_-24px_rgba(88,101,242,0.5)] hover:ring-[#5865F2]/40" style="animation-delay:80ms"><div aria-hidden="true" class="absolute -top-20 -right-16 h-56 w-56 rounded-full blur-3xl opacity-0 transition-opacity duration-300 group-hover:opacity-30" style="background:radial-gradient(closest-side, #5865F2, transparent 70%)"></div><div class="relative flex items-center gap-3"><span class="grid place-items-center h-14 w-14 rounded-2xl bg-[#5865F2]/15 ring-1 ring-[#5865F2]/30 text-[#5865F2]"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" class="h-7 w-7"><path d="M20.317 4.369a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.211.375-.444.864-.608 1.249a18.27 18.27 0 0 0-5.487 0 12.6 12.6 0 0 0-.617-1.25.077.077 0 0 0-.079-.036A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.1 13.1 0 0 1-1.872-.892.077.077 0 0 1-.008-.128c.126-.094.252-.192.372-.291a.074.074 0 0 1 .078-.01c3.927 1.793 8.18 1.793 12.061 0a.074.074 0 0 1 .079.009c.12.099.246.198.373.292a.077.077 0 0 1-.006.127 12.3 12.3 0 0 1-1.873.891.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.84 19.84 0 0 0 6.002-3.03.077.077 0 0 0 .032-.056c.5-5.177-.838-9.673-3.549-13.66a.06.06 0 0 0-.031-.028zM8.02 15.331c-1.182 0-2.157-1.085-2.157-2.419 0-1.333.956-2.418 2.157-2.418 1.21 0 2.176 1.094 2.157 2.418 0 1.334-.956 2.419-2.157 2.419zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.418 2.157-2.418 1.21 0 2.176 1.094 2.157 2.418 0 1.334-.946 2.419-2.157 2.419z"></path></svg></span><span class="inline-flex items-center rounded-full bg-[#0B0D10] ring-1 ring-[#252A34] px-2.5 py-1 text-[11px] font-medium uppercase tracking-wide text-ink-muted">Discord</span></div><h3 class="relative mt-5 text-2xl font-bold text-ink tracking-tight">Наш Discord</h3><p class="relative mt-2 text-sm text-ink-muted leading-relaxed max-w-md">Новости обновлений, поиск тиммейтов для P2P-комнат, ивенты и общение игроков.</p><a href="https://discord.gg/hUWXHNUZTQ" target="_blank" rel="noopener noreferrer" class="relative mt-6 inline-flex items-center gap-2 rounded-xl bg-[#5865F2] px-5 py-3 text-sm font-semibold text-white transition-all hover:bg-[#4752C4] hover:shadow-[0_0_24px_-6px_rgba(88,101,242,0.7)]"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" class="h-4 w-4"><path d="M20.317 4.369a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.211.375-.444.864-.608 1.249a18.27 18.27 0 0 0-5.487 0 12.6 12.6 0 0 0-.617-1.25.077.077 0 0 0-.079-.036A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.1 13.1 0 0 1-1.872-.892.077.077 0 0 1-.008-.128c.126-.094.252-.192.372-.291a.074.074 0 0 1 .078-.01c3.927 1.793 8.18 1.793 12.061 0a.074.074 0 0 1 .079.009c.12.099.246.198.373.292a.077.077 0 0 1-.006.127 12.3 12.3 0 0 1-1.873.891.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.84 19.84 0 0 0 6.002-3.03.077.077 0 0 0 .032-.056c.5-5.177-.838-9.673-3.549-13.66a.06.06 0 0 0-.031-.028zM8.02 15.331c-1.182 0-2.157-1.085-2.157-2.419 0-1.333.956-2.418 2.157-2.418 1.21 0 2.176 1.094 2.157 2.418 0 1.334-.956 2.419-2.157 2.419zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.418 2.157-2.418 1.21 0 2.176 1.094 2.157 2.418 0 1.334-.946 2.419-2.157 2.419z"></path></svg>Войти в Discord<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-right h-4 w-4 opacity-80" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></a></div><div class="reveal-init group relative overflow-hidden rounded-2xl bg-[#161920] ring-1 ring-[#252A34] p-7 transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_24px_60px_-24px_rgba(229,231,235,0.35)] hover:ring-ink/30" style="animation-delay:160ms"><div aria-hidden="true" class="absolute -top-20 -right-16 h-56 w-56 rounded-full blur-3xl opacity-0 transition-opacity duration-300 group-hover:opacity-25" style="background:radial-gradient(closest-side, rgba(229,231,235,0.6), transparent 70%)"></div><div class="relative flex items-center gap-3"><span class="grid place-items-center h-14 w-14 rounded-2xl bg-white/10 ring-1 ring-white/20 text-ink"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" class="h-7 w-7"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.382 1.236-3.22-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.838 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222 0 1.606-.014 2.898-.014 3.293 0 .322.216.694.825.576C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"></path></svg></span><span class="inline-flex items-center rounded-full bg-[#0B0D10] ring-1 ring-[#252A34] px-2.5 py-1 text-[11px] font-medium uppercase tracking-wide text-ink-muted">GitHub</span></div><h3 class="relative mt-5 text-2xl font-bold text-ink tracking-tight">GitHub</h3><p class="relative mt-2 text-sm text-ink-muted leading-relaxed max-w-md">Исходный код лаунчера, отчёты об ошибках, идеи и готовые сборки релизов. Open Source.</p><a href="https://github.com/kovikmc/KovikMC" target="_blank" rel="noopener noreferrer" class="relative mt-6 inline-flex items-center gap-2 rounded-xl bg-ink px-5 py-3 text-sm font-semibold text-[#0B0D10] transition-all hover:bg-white hover:shadow-[0_0_24px_-6px_rgba(229,231,235,0.5)]"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" class="h-4 w-4"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.382 1.236-3.22-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.838 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222 0 1.606-.014 2.898-.014 3.293 0 .322.216.694.825.576C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"></path></svg>Открыть на GitHub<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-right h-4 w-4 opacity-80" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></a></div></div></div></section></main><footer class="mt-auto bg-[#0B0D10] border-t border-[#1c2029]"><div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pt-14 pb-10"><div class="flex flex-col lg:flex-row lg:items-start lg:justify-between gap-8 pb-10 border-b border-[#1c2029]"><div class="max-w-sm"><div class="flex items-center gap-2.5"><span class="relative grid place-items-center rounded-[15%] overflow-hidden" style="width:36px;height:36px;background:linear-gradient(160deg, #1E2227 0%, #14171A 50%, #0D0F12 100%);box-shadow:inset 0 1px 0 rgba(255,255,255,0.06), 0 6px 18px -8px rgba(0,0,0,0.7)" aria-hidden="true"><svg width="36" height="36" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg"><line x1="13" y1="9" x2="13" y2="31" stroke="#F5F6F7" stroke-width="4.2" stroke-linecap="round"></line><line x1="20.5" y1="20" x2="31" y2="9" stroke="#1DBE76" stroke-width="4.2" stroke-linecap="round"></line><line x1="20.5" y1="20" x2="32" y2="31" stroke="#F5F6F7" stroke-width="4.2" stroke-linecap="round"></line></svg></span><div class="flex items-center gap-2.5"><span class="font-extrabold tracking-tight text-ink text-lg">Kovik<span class="text-emerald">MC</span></span></div></div><p class="mt-4 text-sm text-ink-muted leading-relaxed">Один лаунчер — всё под контролем.</p></div><div class="grid grid-cols-2 sm:grid-cols-3 gap-8 sm:gap-12"><div><div class="text-[11px] font-semibold uppercase tracking-[0.18em] text-ink-faint mb-3">Навигация</div><div class="flex flex-col gap-2.5"><a href="#download" class="text-sm text-ink-muted hover:text-emerald transition-colors inline-flex items-center gap-1.5">Скачать</a><a href="#features" class="text-sm text-ink-muted hover:text-emerald transition-colors inline-flex items-center gap-1.5">Возможности</a><a href="https://discord.gg/hUWXHNUZTQ" target="_blank" rel="noopener noreferrer" class="text-sm text-ink-muted hover:text-emerald transition-colors inline-flex items-center gap-1.5">Discord</a><a href="https://t.me/kovikmc" target="_blank" rel="noopener noreferrer" class="text-sm text-ink-muted hover:text-emerald transition-colors inline-flex items-center gap-1.5">Telegram</a><a href="https://github.com/kovikmc/KovikMC" target="_blank" rel="noopener noreferrer" class="text-sm text-ink-muted hover:text-emerald transition-colors inline-flex items-center gap-1.5">GitHub</a></div></div><div><div class="text-[11px] font-semibold uppercase tracking-[0.18em] text-ink-faint mb-3">Сообщество</div><div class="flex flex-col gap-2.5"><a href="https://discord.gg/hUWXHNUZTQ" target="_blank" rel="noopener noreferrer" class="text-sm text-ink-muted hover:text-emerald transition-colors inline-flex items-center gap-1.5">Discord</a><a href="https://t.me/kovikmc" target="_blank" rel="noopener noreferrer" class="text-sm text-ink-muted hover:text-emerald transition-colors inline-flex items-center gap-1.5">Telegram</a><a href="https://github.com/kovikmc/KovikMC" target="_blank" rel="noopener noreferrer" class="text-sm text-ink-muted hover:text-emerald transition-colors inline-flex items-center gap-1.5">GitHub</a><a href="https://github.com/kovikmc/KovikMC/releases" target="_blank" rel="noopener noreferrer" class="text-sm text-ink-muted hover:text-emerald transition-colors inline-flex items-center gap-1.5">Релизы</a></div></div><div><div class="text-[11px] font-semibold uppercase tracking-[0.18em] text-ink-faint mb-3">Язык</div><div class="flex flex-col gap-2.5"><div class="inline-flex items-center rounded-full bg-[#0E1117] ring-1 ring-[#252A34] p-0.5 select-none" role="group" aria-label="Language"><button type="button" aria-pressed="true" class="relative rounded-full font-semibold uppercase tracking-wider transition-colors duration-200 text-[11px] px-2.5 py-1 text-[#06140B] bg-emerald shadow-[0_0_0_1px_rgba(34,197,94,0.5),0_6px_18px_-8px_rgba(34,197,94,0.7)]">ru</button><button type="button" aria-pressed="false" class="relative rounded-full font-semibold uppercase tracking-wider transition-colors duration-200 text-[11px] px-2.5 py-1 text-ink-muted hover:text-ink">en</button></div></div></div></div></div><div class="mt-8 flex flex-col md:flex-row md:items-center md:justify-between gap-4"><p class="text-[12px] text-ink-faint">© 2026 KovikMC. Все права защищены.</p><p class="text-[12px] text-ink-faint max-w-2xl md:text-right leading-relaxed">KovikMC не является официальным продуктом Mojang Studios или Microsoft. Minecraft — товарный знак Mojang Studios. Проект распространяется бесплатно и с открытым исходным кодом.</p></div></div></footer><!--$--><!--/$--><script src="/_next/static/chunks/c3f7c53421ff9a6f.js" id="_R_" async=""></script><script>(self.__next_f=self.__next_f||[]).push([0])</script><script>self.__next_f.push([1,"1:\"$Sreact.fragment\"\n2:I[81917,[\"/_next/static/chunks/3abc4af3b2381e77.js\"],\"LanguageProvider\"]\n3:I[39756,[\"/_next/static/chunks/2f236954d6a65e12.js\"],\"default\"]\n4:I[37457,[\"/_next/static/chunks/2f236954d6a65e12.js\"],\"default\"]\n5:I[45745,[\"/_next/static/chunks/3abc4af3b2381e77.js\",\"/_next/static/chunks/f91eee9619b4b761.js\"],\"Header\"]\n6:I[80941,[\"/_next/static/chunks/3abc4af3b2381e77.js\",\"/_next/static/chunks/f91eee9619b4b761.js\"],\"Hero\"]\n7:I[57908,[\"/_next/static/chunks/3abc4af3b2381e77.js\",\"/_next/static/chunks/f91eee9619b4b761.js\"],\"Features\"]\n8:I[89364,[\"/_next/static/chunks/3abc4af3b2381e77.js\",\"/_next/static/chunks/f91eee9619b4b761.js\"],\"Download\"]\n9:I[88085,[\"/_next/static/chunks/3abc4af3b2381e77.js\",\"/_next/static/chunks/f91eee9619b4b761.js\"],\"Community\"]\na:I[58211,[\"/_next/static/chunks/3abc4af3b2381e77.js\",\"/_next/static/chunks/f91eee9619b4b761.js\"],\"Footer\"]\nb:I[97367,[\"/_next/static/chunks/2f236954d6a65e12.js\"],\"OutletBoundary\"]\nc:\"$Sreact.suspense\"\ne:I[97367,[\"/_next/static/chunks/2f236954d6a65e12.js\"],\"ViewportBoundary\"]\n10:I[97367,[\"/_next/static/chunks/2f236954d6a65e12.js\"],\"MetadataBoundary\"]\n12:I[68027,[\"/_next/static/chunks/2f236954d6a65e12.js\"],\"default\"]\n:HL[\"/_next/static/chunks/004eeeb12aea8e8e.css\",\"style\"]\n:HL[\"/_next/static/chunks/0909221d54ad7179.css\",\"style\"]\n:HL[\"/_next/static/media/1a099d89ee94ee96-s.p.f6ed4c33.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/media/fba5a26ea33df6a3-s.p.1bbdebe6.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n"])</script><script>self.__next_f.push([1,"0:{\"P\":null,\"b\":\"wUm6fnaFVytgyDEnyqEBY\",\"c\":[\"\",\"\"],\"q\":\"\",\"i\":false,\"f\":[[[\"\",{\"children\":[\"__PAGE__\",{}]},\"$undefined\",\"$undefined\",true],[[\"$\",\"$1\",\"c\",{\"children\":[[[\"$\",\"link\",\"0\",{\"rel\":\"stylesheet\",\"href\":\"/_next/static/chunks/004eeeb12aea8e8e.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\",\"nonce\":\"$undefined\"}],[\"$\",\"link\",\"1\",{\"rel\":\"stylesheet\",\"href\":\"/_next/static/chunks/0909221d54ad7179.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\",\"nonce\":\"$undefined\"}],[\"$\",\"script\",\"script-0\",{\"src\":\"/_next/static/chunks/3abc4af3b2381e77.js\",\"async\":true,\"nonce\":\"$undefined\"}]],[\"$\",\"html\",null,{\"lang\":\"ru\",\"suppressHydrationWarning\":true,\"children\":[\"$\",\"body\",null,{\"className\":\"plus_jakarta_sans_93a0287b-module__SQn-Aq__variable font-sans antialiased bg-background text-foreground min-h-screen flex flex-col\",\"children\":[\"$\",\"$L2\",null,{\"children\":[\"$\",\"$L3\",null,{\"parallelRouterKey\":\"children\",\"error\":\"$undefined\",\"errorStyles\":\"$undefined\",\"errorScripts\":\"$undefined\",\"template\":[\"$\",\"$L4\",null,{}],\"templateStyles\":\"$undefined\",\"templateScripts\":\"$undefined\",\"notFound\":[[[\"$\",\"title\",null,{\"children\":\"404: This page could not be found.\"}],[\"$\",\"div\",null,{\"style\":{\"fontFamily\":\"system-ui,\\\"Segoe UI\\\",Roboto,Helvetica,Arial,sans-serif,\\\"Apple Color Emoji\\\",\\\"Segoe UI Emoji\\\"\",\"height\":\"100vh\",\"textAlign\":\"center\",\"display\":\"flex\",\"flexDirection\":\"column\",\"alignItems\":\"center\",\"justifyContent\":\"center\"},\"children\":[\"$\",\"div\",null,{\"children\":[[\"$\",\"style\",null,{\"dangerouslySetInnerHTML\":{\"__html\":\"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}\"}}],[\"$\",\"h1\",null,{\"className\":\"next-error-h1\",\"style\":{\"display\":\"inline-block\",\"margin\":\"0 20px 0 0\",\"padding\":\"0 23px 0 0\",\"fontSize\":24,\"fontWeight\":500,\"verticalAlign\":\"top\",\"lineHeight\":\"49px\"},\"children\":404}],[\"$\",\"div\",null,{\"style\":{\"display\":\"inline-block\"},\"children\":[\"$\",\"h2\",null,{\"style\":{\"fontSize\":14,\"fontWeight\":400,\"lineHeight\":\"49px\",\"margin\":0},\"children\":\"This page could not be found.\"}]}]]}]}]],[]],\"forbidden\":\"$undefined\",\"unauthorized\":\"$undefined\"}]}]}]}]]}],{\"children\":[[\"$\",\"$1\",\"c\",{\"children\":[[[\"$\",\"$L5\",null,{}],[\"$\",\"main\",null,{\"className\":\"flex-1 flex flex-col\",\"children\":[[\"$\",\"$L6\",null,{}],[\"$\",\"$L7\",null,{}],[\"$\",\"$L8\",null,{}],[\"$\",\"$L9\",null,{}]]}],[\"$\",\"$La\",null,{}]],[[\"$\",\"script\",\"script-0\",{\"src\":\"/_next/static/chunks/f91eee9619b4b761.js\",\"async\":true,\"nonce\":\"$undefined\"}]],[\"$\",\"$Lb\",null,{\"children\":[\"$\",\"$c\",null,{\"name\":\"Next.MetadataOutlet\",\"children\":\"$@d\"}]}]]}],{},null,false,false]},null,false,false],[\"$\",\"$1\",\"h\",{\"children\":[null,[\"$\",\"$Le\",null,{\"children\":\"$Lf\"}],[\"$\",\"div\",null,{\"hidden\":true,\"children\":[\"$\",\"$L10\",null,{\"children\":[\"$\",\"$c\",null,{\"name\":\"Next.Metadata\",\"children\":\"$L11\"}]}]}],[\"$\",\"meta\",null,{\"name\":\"next-size-adjust\",\"content\":\"\"}]]}],false]],\"m\":\"$undefined\",\"G\":[\"$12\",[]],\"S\":true}\n"])</script><script>self.__next_f.push([1,"f:[[\"$\",\"meta\",\"0\",{\"charSet\":\"utf-8\"}],[\"$\",\"meta\",\"1\",{\"name\":\"viewport\",\"content\":\"width=device-width, initial-scale=1\"}],[\"$\",\"meta\",\"2\",{\"name\":\"theme-color\",\"content\":\"#0B0D10\"}],[\"$\",\"meta\",\"3\",{\"name\":\"color-scheme\",\"content\":\"dark\"}]]\n"])</script><script>self.__next_f.push([1,"13:I[27201,[\"/_next/static/chunks/2f236954d6a65e12.js\"],\"IconMark\"]\nd:null\n"])</script><script>self.__next_f.push([1,"11:[[\"$\",\"title\",\"0\",{\"children\":\"KovikMC — Лаунчер Minecraft\"}],[\"$\",\"meta\",\"1\",{\"name\":\"description\",\"content\":\"KovikMC — изолированные сборки, удобное управление модами, офлайн- и Kovik-аккаунты, скины и совместная игра через P2P. Один лаунчер — всё под контролем.\"}],[\"$\",\"meta\",\"2\",{\"name\":\"application-name\",\"content\":\"KovikMC\"}],[\"$\",\"meta\",\"3\",{\"name\":\"author\",\"content\":\"KovikMC Team\"}],[\"$\",\"meta\",\"4\",{\"name\":\"keywords\",\"content\":\"KovikMC,Minecraft launcher,лаунчер Minecraft,Minecraft,P2P,моды,Forge,Fabric,Quilt,Yggdrasil,open source\"}],[\"$\",\"meta\",\"5\",{\"name\":\"creator\",\"content\":\"KovikMC Team\"}],[\"$\",\"meta\",\"6\",{\"name\":\"robots\",\"content\":\"index, follow\"}],[\"$\",\"meta\",\"7\",{\"property\":\"og:title\",\"content\":\"KovikMC — Лаунчер Minecraft\"}],[\"$\",\"meta\",\"8\",{\"property\":\"og:description\",\"content\":\"Изолированные сборки, удобное управление модами, офлайн- и Kovik-аккаунты, скины и совместная игра через P2P. Один лаунчер — всё под контролем.\"}],[\"$\",\"meta\",\"9\",{\"property\":\"og:url\",\"content\":\"https://kovikmc.github.io/\"}],[\"$\",\"meta\",\"10\",{\"property\":\"og:site_name\",\"content\":\"KovikMC\"}],[\"$\",\"meta\",\"11\",{\"property\":\"og:locale\",\"content\":\"ru_RU\"}],[\"$\",\"meta\",\"12\",{\"property\":\"og:locale:alternate\",\"content\":\"en_US\"}],[\"$\",\"meta\",\"13\",{\"property\":\"og:type\",\"content\":\"website\"}],[\"$\",\"meta\",\"14\",{\"name\":\"twitter:card\",\"content\":\"summary_large_image\"}],[\"$\",\"meta\",\"15\",{\"name\":\"twitter:title\",\"content\":\"KovikMC — Minecraft Launcher\"}],[\"$\",\"meta\",\"16\",{\"name\":\"twitter:description\",\"content\":\"Isolated builds, easy mod management, offline and Kovik accounts, skins, and P2P co-op.\"}],[\"$\",\"link\",\"17\",{\"rel\":\"icon\",\"href\":\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cdefs%3E%3ClinearGradient id='bg' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%231E2227'/%3E%3Cstop offset='0.5' stop-color='%2314171A'/%3E%3Cstop offset='1' stop-color='%230D0F12'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='40' height='40' rx='6' fill='url(%23bg)'/%3E%3Cg stroke-width='4.2' stroke-linecap='round' fill='none'%3E%3Cline x1='13' y1='9' x2='13' y2='31' stroke='%23F5F6F7'/%3E%3Cline x1='20.5' y1='20' x2='31' y2='9' stroke='%231DBE76'/%3E%3Cline x1='20.5' y1='20' x2='32' y2='31' stroke='%23F5F6F7'/%3E%3C/g%3E%3C/svg%3E\",\"type\":\"image/svg+xml\"}],[\"$\",\"$L13\",\"18\",{}]]\n"])</script></body></html>
+﻿<!DOCTYPE html>
+<!--wUm6fnaFVytgyDEnyqEBY-->
+<html lang="ru">
+<head>
+<meta charSet="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<link rel="preload" href="/_next/static/media/1a099d89ee94ee96-s.p.f6ed4c33.woff2" as="font" crossorigin="" type="font/woff2"/>
+<link rel="preload" href="/_next/static/media/fba5a26ea33df6a3-s.p.1bbdebe6.woff2" as="font" crossorigin="" type="font/woff2"/>
+<link rel="stylesheet" href="/_next/static/chunks/004eeeb12aea8e8e.css" data-precedence="next"/>
+<link rel="stylesheet" href="/_next/static/chunks/0909221d54ad7179.css" data-precedence="next"/>
+<link rel="preload" as="script" fetchPriority="low" href="/_next/static/chunks/c3f7c53421ff9a6f.js"/>
+<script src="/_next/static/chunks/771dedee3f5e1621.js" async="">
+</script>
+<script src="/_next/static/chunks/38e4f1023cd4d0e8.js" async="">
+</script>
+<script src="/_next/static/chunks/turbopack-3743c8883a96d4f8.js" async="">
+</script>
+<script src="/_next/static/chunks/3abc4af3b2381e77.js" async="">
+</script>
+<script src="/_next/static/chunks/2f236954d6a65e12.js" async="">
+</script>
+<script src="/_next/static/chunks/f91eee9619b4b761.js" async="">
+</script>
+<meta name="next-size-adjust" content=""/>
+<meta name="theme-color" content="#0B0D10"/>
+<meta name="color-scheme" content="dark"/>
+<title>KovikMC — Лаунчер Minecraft</title>
+<meta name="description" content="KovikMC — изолированные сборки, удобное управление модами, офлайн- и Kovik-аккаунты, скины и совместная игра через P2P. Один лаунчер — всё под контролем."/>
+<meta name="application-name" content="KovikMC"/>
+<meta name="author" content="KovikMC Team"/>
+<meta name="keywords" content="KovikMC,Minecraft launcher,лаунчер Minecraft,Minecraft,P2P,моды,Forge,Fabric,Quilt,Yggdrasil,open source"/>
+<meta name="creator" content="KovikMC Team"/>
+<meta name="robots" content="index, follow"/>
+<meta property="og:title" content="KovikMC — Лаунчер Minecraft"/>
+<meta property="og:description" content="Изолированные сборки, удобное управление модами, офлайн- и Kovik-аккаунты, скины и совместная игра через P2P. Один лаунчер — всё под контролем."/>
+<meta property="og:url" content="https://kovikmc.github.io/"/>
+<meta property="og:site_name" content="KovikMC"/>
+<meta property="og:locale" content="ru_RU"/>
+<meta property="og:locale:alternate" content="en_US"/>
+<meta property="og:type" content="website"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="KovikMC — Minecraft Launcher"/>
+<meta name="twitter:description" content="Isolated builds, easy mod management, offline and Kovik accounts, skins, and P2P co-op."/>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=&#x27;http://www.w3.org/2000/svg&#x27; viewBox=&#x27;0 0 40 40&#x27;%3E%3Cdefs%3E%3ClinearGradient id=&#x27;bg&#x27; x1=&#x27;0&#x27; y1=&#x27;0&#x27; x2=&#x27;1&#x27; y2=&#x27;1&#x27;%3E%3Cstop offset=&#x27;0&#x27; stop-color=&#x27;%231E2227&#x27;/%3E%3Cstop offset=&#x27;0.5&#x27; stop-color=&#x27;%2314171A&#x27;/%3E%3Cstop offset=&#x27;1&#x27; stop-color=&#x27;%230D0F12&#x27;/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width=&#x27;40&#x27; height=&#x27;40&#x27; rx=&#x27;6&#x27; fill=&#x27;url(%23bg)&#x27;/%3E%3Cg stroke-width=&#x27;4.2&#x27; stroke-linecap=&#x27;round&#x27; fill=&#x27;none&#x27;%3E%3Cline x1=&#x27;13&#x27; y1=&#x27;9&#x27; x2=&#x27;13&#x27; y2=&#x27;31&#x27; stroke=&#x27;%23F5F6F7&#x27;/%3E%3Cline x1=&#x27;20.5&#x27; y1=&#x27;20&#x27; x2=&#x27;31&#x27; y2=&#x27;9&#x27; stroke=&#x27;%231DBE76&#x27;/%3E%3Cline x1=&#x27;20.5&#x27; y1=&#x27;20&#x27; x2=&#x27;32&#x27; y2=&#x27;31&#x27; stroke=&#x27;%23F5F6F7&#x27;/%3E%3C/g%3E%3C/svg%3E" type="image/svg+xml"/>
+<script src="/_next/static/chunks/a6dad97d9634a72d.js" noModule="">
+</script>
+</head>
+<body class="plus_jakarta_sans_93a0287b-module__SQn-Aq__variable font-sans antialiased bg-background text-foreground min-h-screen flex flex-col">
+<div hidden="">
+<!--$-->
+<!--/$-->
+</div>
+<header class="sticky top-0 z-50 transition-all duration-300 bg-transparent">
+<div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+<div class="flex h-16 sm:h-18 items-center justify-between gap-4">
+<a href="#hero" class="flex items-center transition-opacity hover:opacity-90" aria-label="KovikMC">
+<div class="flex items-center gap-2.5">
+<span class="relative grid place-items-center rounded-[15%] overflow-hidden" style="width:36px;height:36px;background:linear-gradient(160deg, #1E2227 0%, #14171A 50%, #0D0F12 100%);box-shadow:inset 0 1px 0 rgba(255,255,255,0.06), 0 6px 18px -8px rgba(0,0,0,0.7)" aria-hidden="true">
+<svg width="36" height="36" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+<line x1="13" y1="9" x2="13" y2="31" stroke="#F5F6F7" stroke-width="4.2" stroke-linecap="round">
+</line>
+<line x1="20.5" y1="20" x2="31" y2="9" stroke="#1DBE76" stroke-width="4.2" stroke-linecap="round">
+</line>
+<line x1="20.5" y1="20" x2="32" y2="31" stroke="#F5F6F7" stroke-width="4.2" stroke-linecap="round">
+</line>
+</svg>
+</span>
+<div class="flex items-center gap-2.5">
+<span class="font-extrabold tracking-tight text-ink text-lg">Kovik<span class="text-emerald">MC</span>
+</span>
+</div>
+</div>
+</a>
+<nav class="hidden md:flex items-center gap-1" aria-label="Primary">
+<a href="#" class="inline-flex items-center gap-2 rounded-full px-3 py-1.5 text-sm font-medium text-ink-muted hover:text-ink transition-colors hover:bg-white/5">
+<span>Скачать</span>
+</a>
+<a href="#" class="inline-flex items-center gap-2 rounded-full px-3 py-1.5 text-sm font-medium text-ink-muted hover:text-ink transition-colors hover:bg-white/5">
+<span>Возможности</span>
+</a>
+<a href="https://discord.gg/hUWXHNUZTQ" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-full px-3 py-1.5 text-sm font-medium text-ink-muted hover:text-ink transition-colors hover:bg-white/5">
+<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" class="h-3.5 w-3.5">
+<path d="M20.317 4.369a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.211.375-.444.864-.608 1.249a18.27 18.27 0 0 0-5.487 0 12.6 12.6 0 0 0-.617-1.25.077.077 0 0 0-.079-.036A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.1 13.1 0 0 1-1.872-.892.077.077 0 0 1-.008-.128c.126-.094.252-.192.372-.291a.074.074 0 0 1 .078-.01c3.927 1.793 8.18 1.793 12.061 0a.074.074 0 0 1 .079.009c.12.099.246.198.373.292a.077.077 0 0 1-.006.127 12.3 12.3 0 0 1-1.873.891.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.84 19.84 0 0 0 6.002-3.03.077.077 0 0 0 .032-.056c.5-5.177-.838-9.673-3.549-13.66a.06.06 0 0 0-.031-.028zM8.02 15.331c-1.182 0-2.157-1.085-2.157-2.419 0-1.333.956-2.418 2.157-2.418 1.21 0 2.176 1.094 2.157 2.418 0 1.334-.956 2.419-2.157 2.419zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.418 2.157-2.418 1.21 0 2.176 1.094 2.157 2.418 0 1.334-.946 2.419-2.157 2.419z">
+</path>
+</svg>
+<span>Наш Discord</span>
+</a>
+<a href="https://github.com/kovikmc/KovikMC" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-full px-3 py-1.5 text-sm font-medium text-ink-muted hover:text-ink transition-colors hover:bg-white/5">
+<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" class="h-3.5 w-3.5">
+<path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.382 1.236-3.22-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.838 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222 0 1.606-.014 2.898-.014 3.293 0 .322.216.694.825.576C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12">
+</path>
+</svg>
+<span>GitHub</span>
+</a>
+</nav>
+<div class="hidden md:flex items-center gap-3">
+<div class="inline-flex items-center rounded-full bg-[#0E1117] ring-1 ring-[#252A34] p-0.5 select-none" role="group" aria-label="Language">
+<button type="button" aria-pressed="true" class="relative rounded-full font-semibold uppercase tracking-wider transition-colors duration-200 text-[11px] px-2.5 py-1 text-[#06140B] bg-emerald shadow-[0_0_0_1px_rgba(34,197,94,0.5),0_6px_18px_-8px_rgba(34,197,94,0.7)]">ru</button>
+<button type="button" aria-pressed="false" class="relative rounded-full font-semibold uppercase tracking-wider transition-colors duration-200 text-[11px] px-2.5 py-1 text-ink-muted hover:text-ink">en</button>
+</div>
+<a href="#download" class="inline-flex items-center gap-2 rounded-full bg-emerald px-4 py-2 text-sm font-semibold text-[#06140B] transition-all hover:bg-[#16A34A] hover:shadow-[0_0_22px_-4px_rgba(34,197,94,0.6)]">Скачать</a>
+</div>
+<button type="button" class="md:hidden inline-flex items-center justify-center h-10 w-10 rounded-lg ring-1 ring-[#252A34] bg-[#0E1117] text-ink hover:text-emerald transition-colors" aria-expanded="false" aria-controls="mobile-nav" aria-label="Меню">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu h-5 w-5" aria-hidden="true">
+<path d="M4 12h16">
+</path>
+<path d="M4 18h16">
+</path>
+<path d="M4 6h16">
+</path>
+</svg>
+</button>
+</div>
+</div>
+<div id="mobile-nav" class="md:hidden overflow-hidden transition-[max-height,opacity] duration-300 ease-out glass border-b border-[#1c2029] max-h-0 opacity-0 pointer-events-none">
+<div class="px-4 sm:px-6 py-4 flex flex-col gap-1">
+<a href="#" class="flex items-center gap-3 rounded-xl px-3 py-3 text-base font-medium text-ink hover:bg-white/5 hover:text-emerald transition-colors">
+<span>Скачать</span>
+</a>
+<a href="#" class="flex items-center gap-3 rounded-xl px-3 py-3 text-base font-medium text-ink hover:bg-white/5 hover:text-emerald transition-colors">
+<span>Возможности</span>
+</a>
+<a href="https://discord.gg/hUWXHNUZTQ" target="_blank" rel="noopener noreferrer" class="flex items-center gap-3 rounded-xl px-3 py-3 text-base font-medium text-ink hover:bg-white/5 hover:text-emerald transition-colors">
+<span class="grid place-items-center h-8 w-8 rounded-lg bg-[#0E1117] ring-1 ring-[#252A34]">
+<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" class="h-4 w-4">
+<path d="M20.317 4.369a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.211.375-.444.864-.608 1.249a18.27 18.27 0 0 0-5.487 0 12.6 12.6 0 0 0-.617-1.25.077.077 0 0 0-.079-.036A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.1 13.1 0 0 1-1.872-.892.077.077 0 0 1-.008-.128c.126-.094.252-.192.372-.291a.074.074 0 0 1 .078-.01c3.927 1.793 8.18 1.793 12.061 0a.074.074 0 0 1 .079.009c.12.099.246.198.373.292a.077.077 0 0 1-.006.127 12.3 12.3 0 0 1-1.873.891.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.84 19.84 0 0 0 6.002-3.03.077.077 0 0 0 .032-.056c.5-5.177-.838-9.673-3.549-13.66a.06.06 0 0 0-.031-.028zM8.02 15.331c-1.182 0-2.157-1.085-2.157-2.419 0-1.333.956-2.418 2.157-2.418 1.21 0 2.176 1.094 2.157 2.418 0 1.334-.956 2.419-2.157 2.419zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.418 2.157-2.418 1.21 0 2.176 1.094 2.157 2.418 0 1.334-.946 2.419-2.157 2.419z">
+</path>
+</svg>
+</span>
+<span>Наш Discord</span>
+</a>
+<a href="https://github.com/kovikmc/KovikMC" target="_blank" rel="noopener noreferrer" class="flex items-center gap-3 rounded-xl px-3 py-3 text-base font-medium text-ink hover:bg-white/5 hover:text-emerald transition-colors">
+<span class="grid place-items-center h-8 w-8 rounded-lg bg-[#0E1117] ring-1 ring-[#252A34]">
+<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" class="h-4 w-4">
+<path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.382 1.236-3.22-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.838 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222 0 1.606-.014 2.898-.014 3.293 0 .322.216.694.825.576C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12">
+</path>
+</svg>
+</span>
+<span>GitHub</span>
+</a>
+<div class="mt-3 flex items-center justify-between gap-4 pt-3 border-t border-[#1c2029]">
+<div class="inline-flex items-center rounded-full bg-[#0E1117] ring-1 ring-[#252A34] p-0.5 select-none" role="group" aria-label="Language">
+<button type="button" aria-pressed="true" class="relative rounded-full font-semibold uppercase tracking-wider transition-colors duration-200 text-[11px] px-2.5 py-1 text-[#06140B] bg-emerald shadow-[0_0_0_1px_rgba(34,197,94,0.5),0_6px_18px_-8px_rgba(34,197,94,0.7)]">ru</button>
+<button type="button" aria-pressed="false" class="relative rounded-full font-semibold uppercase tracking-wider transition-colors duration-200 text-[11px] px-2.5 py-1 text-ink-muted hover:text-ink">en</button>
+</div>
+<a href="#download" class="inline-flex items-center gap-2 rounded-full bg-emerald px-4 py-2 text-sm font-semibold text-[#06140B]">Скачать</a>
+</div>
+</div>
+</div>
+</header>
+<main class="flex-1 flex flex-col">
+<section id="hero" class="relative pt-10 sm:pt-16 lg:pt-20 pb-16 lg:pb-24 overflow-hidden">
+<div aria-hidden="true" class="absolute inset-0 -z-10">
+<div class="absolute inset-0 grid-bg grid-bg-anim mask-fade-b opacity-50">
+</div>
+<div class="absolute -top-40 left-1/2 -translate-x-1/2 h-[420px] w-[820px] rounded-full blur-3xl opacity-40" style="background:radial-gradient(closest-side, rgba(34,197,94,0.18), transparent 70%)">
+</div>
+<div class="absolute top-1/3 -left-32 h-[360px] w-[360px] rounded-full blur-3xl opacity-30" style="background:radial-gradient(closest-side, rgba(124,58,236,0.18), transparent 70%)">
+</div>
+<div class="absolute bottom-0 right-0 h-[300px] w-[420px] rounded-full blur-3xl opacity-20" style="background:radial-gradient(closest-side, rgba(59,130,246,0.22), transparent 70%)">
+</div>
+</div>
+<div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+<div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+<div class="lg:col-span-6 flex flex-col gap-6 lg:gap-7">
+<div class="reveal-in" style="animation-delay:60ms">
+<span class="inline-flex items-center gap-2 rounded-full px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.18em]" style="background:#0B1F16;border:1px solid #2E7D5B;color:#6EE7A0">СКОРО РЕЛИЗ</span>
+</div>
+<h1 class="reveal-in text-4xl sm:text-5xl lg:text-[3.4rem] font-extrabold leading-[1.05] tracking-tight text-ink" style="animation-delay:120ms">Запускай Minecraft с друзьями — без возни и настроек.</h1>
+<p class="reveal-in text-base sm:text-lg text-ink-muted leading-relaxed max-w-2xl" style="animation-delay:180ms">Изолированные сборки, удобное управление модами, офлайн- и Kovik-аккаунты, скины и совместная игра через P2P. Один лаунчер — всё под контролем.</p>
+<div class="reveal-in flex flex-wrap items-center gap-3 pt-1" style="animation-delay:240ms">
+<button type="button" class="group inline-flex items-center gap-2 rounded-full bg-emerald px-5 py-3 text-sm font-semibold text-[#06140B] transition-all hover:bg-[#16A34A] hover:shadow-[0_0_28px_-6px_rgba(34,197,94,0.8)] hover:-translate-y-0.5">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-down h-4 w-4 transition-transform group-hover:translate-y-0.5" aria-hidden="true">
+<path d="M12 5v14">
+</path>
+<path d="m19 12-7 7-7-7">
+</path>
+</svg>Скачать KovikMC</button>
+<a href="https://discord.gg/hUWXHNUZTQ" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-full bg-[#0E1117] ring-1 ring-[#252A34] px-5 py-3 text-sm font-semibold text-ink transition-all hover:text-ink hover:ring-emerald/40 hover:-translate-y-0.5">
+<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" class="h-4 w-4 text-[#5865F2]">
+<path d="M20.317 4.369a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.211.375-.444.864-.608 1.249a18.27 18.27 0 0 0-5.487 0 12.6 12.6 0 0 0-.617-1.25.077.077 0 0 0-.079-.036A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.1 13.1 0 0 1-1.872-.892.077.077 0 0 1-.008-.128c.126-.094.252-.192.372-.291a.074.074 0 0 1 .078-.01c3.927 1.793 8.18 1.793 12.061 0a.074.074 0 0 1 .079.009c.12.099.246.198.373.292a.077.077 0 0 1-.006.127 12.3 12.3 0 0 1-1.873.891.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.84 19.84 0 0 0 6.002-3.03.077.077 0 0 0 .032-.056c.5-5.177-.838-9.673-3.549-13.66a.06.06 0 0 0-.031-.028zM8.02 15.331c-1.182 0-2.157-1.085-2.157-2.419 0-1.333.956-2.418 2.157-2.418 1.21 0 2.176 1.094 2.157 2.418 0 1.334-.956 2.419-2.157 2.419zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.418 2.157-2.418 1.21 0 2.176 1.094 2.157 2.418 0 1.334-.946 2.419-2.157 2.419z">
+</path>
+</svg>Наш Discord</a>
+<a href="https://t.me/kovikmc" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-full bg-[#0E1117] ring-1 ring-[#252A34] px-5 py-3 text-sm font-semibold text-ink transition-all hover:text-ink hover:ring-emerald/40 hover:-translate-y-0.5">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" class="h-4 w-4" style="color:#229ED9">
+<path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.96 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.173-.18 3.025-2.771 3.08-3.005.008-.028.011-.132-.066-.187s-.177-.037-.252-.022c-.107.024-1.797 1.14-5.071 3.345-.48.33-.914.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.79.027-.218.392-.438 1.095-.665 4.291-1.868 7.153-3.1 8.586-3.686.409-.167 1.515-.554 1.94-.577z">
+</path>
+</svg>Поддержка</a>
+<a href="https://github.com/kovikmc/KovikMC" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-full bg-[#0E1117] ring-1 ring-[#252A34] px-5 py-3 text-sm font-semibold text-ink transition-all hover:text-ink hover:ring-emerald/40 hover:-translate-y-0.5">
+<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" class="h-4 w-4 text-ink">
+<path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.382 1.236-3.22-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.838 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222 0 1.606-.014 2.898-.014 3.293 0 .322.216.694.825.576C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12">
+</path>
+</svg>GitHub</a>
+</div>
+<div class="reveal-in mt-1 inline-flex items-center gap-2.5 rounded-xl bg-[#0E1117] ring-1 ring-violet/25 px-4 py-2.5 text-[13px] text-ink-muted" style="animation-delay:280ms">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-calendar-clock h-4 w-4 text-violet shrink-0" aria-hidden="true">
+<path d="M16 14v2.2l1.6 1">
+</path>
+<path d="M16 2v4">
+</path>
+<path d="M21 7.5V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h3.5">
+</path>
+<path d="M3 10h5">
+</path>
+<path d="M8 2v4">
+</path>
+<circle cx="16" cy="16" r="6">
+</circle>
+</svg>
+
+</div>
+</div>
+<div class="lg:col-span-6 reveal-in" style="animation-delay:240ms">
+<div class="relative w-full max-w-[580px] mx-auto select-none" data-launcher="true">
+<div aria-hidden="true" class="absolute -inset-6 -z-10 blur-2xl opacity-60" style="background:radial-gradient(60% 50% at 70% 20%, rgba(29,190,118,0.16), transparent 70%), radial-gradient(50% 50% at 20% 80%, rgba(124,58,236,0.14), transparent 70%)">
+</div>
+<div class="rounded-2xl overflow-hidden ring-1 ring-[#252A34] bg-[#0D0D0F]" style="box-shadow:0 40px 80px -30px rgba(0,0,0,0.7), 0 0 0 1px rgba(255,255,255,0.02), 0 0 60px -10px rgba(29,190,118,0.12)">
+<div class="flex items-center justify-between h-9 px-3 bg-[#0A0A0A] border-b border-[#2A2A2E]">
+<div class="flex items-center gap-2">
+<span class="relative grid place-items-center rounded-[15%] overflow-hidden" style="width:18px;height:18px;background:linear-gradient(160deg, #1E2227 0%, #14171A 50%, #0D0F12 100%);box-shadow:inset 0 1px 0 rgba(255,255,255,0.06), 0 6px 18px -8px rgba(0,0,0,0.7)" aria-hidden="true">
+<svg width="18" height="18" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+<line x1="13" y1="9" x2="13" y2="31" stroke="#F5F6F7" stroke-width="4.2" stroke-linecap="round">
+</line>
+<line x1="20.5" y1="20" x2="31" y2="9" stroke="#1DBE76" stroke-width="4.2" stroke-linecap="round">
+</line>
+<line x1="20.5" y1="20" x2="32" y2="31" stroke="#F5F6F7" stroke-width="4.2" stroke-linecap="round">
+</line>
+</svg>
+</span>
+<span class="text-[13px] font-bold text-ink leading-none">KovikMC</span>
+</div>
+<div class="flex items-center gap-0.5">
+<button type="button" aria-label="minimize" class="grid place-items-center h-7 w-8 rounded text-ink-faint hover:text-ink hover:bg-white/5 transition-colors">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-minus h-3.5 w-3.5" aria-hidden="true">
+<path d="M5 12h14">
+</path>
+</svg>
+</button>
+<button type="button" aria-label="close" class="grid place-items-center h-7 w-8 rounded text-ink-faint hover:text-white hover:bg-[#E5484D] transition-colors">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x h-3.5 w-3.5" aria-hidden="true">
+<path d="M18 6 6 18">
+</path>
+<path d="m6 6 12 12">
+</path>
+</svg>
+</button>
+</div>
+</div>
+<div class="flex h-[440px]">
+<aside class="w-[200px] shrink-0 bg-[#161618] border-r border-[#26262A] flex flex-col">
+<div class="px-4 pt-4 pb-2 text-[11px] font-semibold uppercase tracking-[0.18em] text-ink-faint">МЕНЮ</div>
+<nav class="flex flex-col gap-1 px-2.5">
+<button type="button" class="group flex items-center gap-2.5 rounded-lg px-2.5 py-2 text-left transition-all bg-[#1F1B33] text-[#8B7BE8]">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-play h-4 w-4 shrink-0 text-[#8B7BE8]" aria-hidden="true">
+<polygon points="6 3 20 12 6 21 6 3">
+</polygon>
+</svg>
+<span class="text-[13px] font-medium truncate">Играть</span>
+</button>
+<button type="button" class="group flex items-center gap-2.5 rounded-lg px-2.5 py-2 text-left transition-all text-[#B0B0B5] hover:text-ink hover:bg-white/5">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-package h-4 w-4 shrink-0 text-ink-faint group-hover:text-ink-muted" aria-hidden="true">
+<path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z">
+</path>
+<path d="M12 22V12">
+</path>
+<polyline points="3.29 7 12 12 20.71 7">
+</polyline>
+<path d="m7.5 4.27 9 5.15">
+</path>
+</svg>
+<span class="text-[13px] font-medium truncate">Моды</span>
+</button>
+<button type="button" class="group flex items-center gap-2.5 rounded-lg px-2.5 py-2 text-left transition-all text-[#B0B0B5] hover:text-ink hover:bg-white/5">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-user h-4 w-4 shrink-0 text-ink-faint group-hover:text-ink-muted" aria-hidden="true">
+<path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2">
+</path>
+<circle cx="12" cy="7" r="4">
+</circle>
+</svg>
+<span class="text-[13px] font-medium truncate">Аккаунты</span>
+</button>
+<button type="button" class="group flex items-center gap-2.5 rounded-lg px-2.5 py-2 text-left transition-all text-[#B0B0B5] hover:text-ink hover:bg-white/5">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shirt h-4 w-4 shrink-0 text-ink-faint group-hover:text-ink-muted" aria-hidden="true">
+<path d="M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23z">
+</path>
+</svg>
+<span class="text-[13px] font-medium truncate">Скины</span>
+</button>
+<button type="button" class="group flex items-center gap-2.5 rounded-lg px-2.5 py-2 text-left transition-all text-[#B0B0B5] hover:text-ink hover:bg-white/5">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-users h-4 w-4 shrink-0 text-ink-faint group-hover:text-ink-muted" aria-hidden="true">
+<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2">
+</path>
+<path d="M16 3.128a4 4 0 0 1 0 7.744">
+</path>
+<path d="M22 21v-2a4 4 0 0 0-3-3.87">
+</path>
+<circle cx="9" cy="7" r="4">
+</circle>
+</svg>
+<span class="text-[13px] font-medium truncate">Друзья / P2P</span>
+</button>
+<button type="button" disabled="" class="group flex items-center gap-2.5 rounded-lg px-2.5 py-2 text-left transition-all text-[#B0B0B5] opacity-60 cursor-not-allowed">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-settings h-4 w-4 shrink-0 text-ink-faint group-hover:text-ink-muted" aria-hidden="true">
+<path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z">
+</path>
+<circle cx="12" cy="12" r="3">
+</circle>
+</svg>
+<span class="text-[13px] font-medium truncate">Настройки</span>
+</button>
+</nav>
+<div class="mt-auto p-3 border-t border-[#26262A]">
+<div class="flex items-center gap-2.5">
+<span class="grid place-items-center h-9 w-9 rounded-lg bg-[#2B2B2E] text-emerald shrink-0" aria-hidden="true">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-question-mark h-5 w-5" aria-hidden="true">
+<circle cx="12" cy="12" r="10">
+</circle>
+<path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3">
+</path>
+<path d="M12 17h.01">
+</path>
+</svg>
+</span>
+<div class="min-w-0">
+<div class="text-[13px] font-semibold text-ink truncate leading-tight">Нет аккаунта</div>
+<div class="text-[11px] text-ink-faint truncate leading-tight mt-0.5">—</div>
+</div>
+</div>
+</div>
+</aside>
+<main class="flex-1 min-w-0 overflow-hidden bg-[#0D0D0F]">
+<div class="flex flex-col h-full">
+<div class="flex flex-wrap items-start justify-between gap-3 px-6 pt-6 pb-4">
+<div class="min-w-0 flex-1 basis-[140px]">
+<h2 class="text-[24px] font-bold text-ink tracking-tight leading-tight">Сборки</h2>
+<p class="mt-1 text-[12px] text-ink-muted leading-snug">Управление изолированными профилями</p>
+</div>
+<div class="shrink-0 flex items-center gap-2 flex-wrap justify-end">
+<button type="button" class="inline-flex items-center gap-1.5 rounded-lg bg-emerald px-3 py-2 text-[13px] font-semibold text-white transition-all hover:bg-[#16A34A] hover:shadow-[0_0_18px_-4px_rgba(29,190,118,0.7)]">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus h-4 w-4" aria-hidden="true">
+<path d="M5 12h14">
+</path>
+<path d="M12 5v14">
+</path>
+</svg>+ Новая сборка</button>
+</div>
+</div>
+<div class="flex-1 grid place-items-center px-6 pb-8">
+<div class="text-[15px] text-ink-faint text-center">Нет сборок</div>
+</div>
+</div>
+</main>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="features" class="relative py-20 lg:py-28">
+<div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+<div class="reveal-init flex flex-col gap-3 items-center text-center" style="animation-delay:0ms">
+<span class="inline-flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.22em] text-emerald/90">
+<span class="h-1 w-1 rounded-full bg-emerald shadow-[0_0_8px_rgba(34,197,94,0.8)]">
+</span>Возможности</span>
+<h2 class="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-ink">Всё, что нужно для удобной игры</h2>
+<p class="text-base sm:text-lg text-ink-muted max-w-2xl leading-relaxed mx-auto">KovikMC берёт на себя рутину: изолированные профили, моды, аккаунты и сеть — чтобы вы просто запускали игру и играли с друзьями.</p>
+</div>
+<div class="mt-12 lg:mt-16 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
+<div class="reveal-init group relative rounded-2xl bg-[#161920] ring-1 ring-[#252A34] p-5 sm:p-6 transition-all duration-300 hover:-translate-y-1.5 hover:bg-[#1A1E27]" style="animation-delay:0ms">
+<div class="absolute inset-0 rounded-2xl ring-1 transition-opacity duration-300 opacity-0 group-hover:opacity-100 group-hover:ring-emerald/50" aria-hidden="true">
+</div>
+<div class="relative inline-grid place-items-center h-12 w-12 rounded-xl ring-1 transition-all bg-emerald/10 ring-emerald/25">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-layers h-6 w-6 text-emerald" aria-hidden="true">
+<path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z">
+</path>
+<path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12">
+</path>
+<path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17">
+</path>
+</svg>
+</div>
+<h3 class="relative mt-4 text-lg font-bold text-ink tracking-tight">Изолированные сборки</h3>
+<p class="relative mt-2 text-sm text-ink-muted leading-relaxed">Создавай отдельные профили под разные версии и модпаки, чтобы ничего не конфликтовало.</p>
+</div>
+<div class="reveal-init group relative rounded-2xl bg-[#161920] ring-1 ring-[#252A34] p-5 sm:p-6 transition-all duration-300 hover:-translate-y-1.5 hover:bg-[#1A1E27]" style="animation-delay:80ms">
+<div class="absolute inset-0 rounded-2xl ring-1 transition-opacity duration-300 opacity-0 group-hover:opacity-100 group-hover:ring-violet/50" aria-hidden="true">
+</div>
+<div class="relative inline-grid place-items-center h-12 w-12 rounded-xl ring-1 transition-all bg-violet/10 ring-violet/25">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-package h-6 w-6 text-violet" aria-hidden="true">
+<path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z">
+</path>
+<path d="M12 22V12">
+</path>
+<polyline points="3.29 7 12 12 20.71 7">
+</polyline>
+<path d="m7.5 4.27 9 5.15">
+</path>
+</svg>
+</div>
+<h3 class="relative mt-4 text-lg font-bold text-ink tracking-tight">Моды и скины</h3>
+<p class="relative mt-2 text-sm text-ink-muted leading-relaxed">Быстрый доступ к модам, кастомизация скинов и удобное управление профилями.</p>
+</div>
+<div class="reveal-init group relative rounded-2xl bg-[#161920] ring-1 ring-[#252A34] p-5 sm:p-6 transition-all duration-300 hover:-translate-y-1.5 hover:bg-[#1A1E27]" style="animation-delay:160ms">
+<div class="absolute inset-0 rounded-2xl ring-1 transition-opacity duration-300 opacity-0 group-hover:opacity-100 group-hover:ring-emerald/50" aria-hidden="true">
+</div>
+<div class="relative inline-grid place-items-center h-12 w-12 rounded-xl ring-1 transition-all bg-emerald/10 ring-emerald/25">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shield-check h-6 w-6 text-emerald" aria-hidden="true">
+<path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z">
+</path>
+<path d="m9 12 2 2 4-4">
+</path>
+</svg>
+</div>
+<h3 class="relative mt-4 text-lg font-bold text-ink tracking-tight">Аккаунты и локальный Yggdrasil</h3>
+<p class="relative mt-2 text-sm text-ink-muted leading-relaxed">Быстрый старт с офлайн-профилем или вход в аккаунт Kovik — без танцев с бубном.</p>
+</div>
+<div class="reveal-init group relative rounded-2xl bg-[#161920] ring-1 ring-[#252A34] p-5 sm:p-6 transition-all duration-300 hover:-translate-y-1.5 hover:bg-[#1A1E27]" style="animation-delay:240ms">
+<div class="absolute inset-0 rounded-2xl ring-1 transition-opacity duration-300 opacity-0 group-hover:opacity-100 group-hover:ring-violet/50" aria-hidden="true">
+</div>
+<div class="relative inline-grid place-items-center h-12 w-12 rounded-xl ring-1 transition-all bg-violet/10 ring-violet/25">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-network h-6 w-6 text-violet" aria-hidden="true">
+<rect x="16" y="16" width="6" height="6" rx="1">
+</rect>
+<rect x="2" y="16" width="6" height="6" rx="1">
+</rect>
+<rect x="9" y="2" width="6" height="6" rx="1">
+</rect>
+<path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3">
+</path>
+<path d="M12 12V8">
+</path>
+</svg>
+</div>
+<h3 class="relative mt-4 text-lg font-bold text-ink tracking-tight">Совместная игра через P2P</h3>
+<p class="relative mt-2 text-sm text-ink-muted leading-relaxed">Создавай комнаты или заходи по коду, чтобы играть с друзьями напрямую без сторонних VPN.</p>
+</div>
+</div>
+</div>
+</section>
+<section id="download" class="relative py-20 lg:py-28 bg-[#111318] border-y border-[#1c2029]">
+<div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+<div class="reveal-init flex flex-col gap-3 items-center text-center" style="animation-delay:0ms">
+<span class="inline-flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.22em] text-emerald/90">
+<span class="h-1 w-1 rounded-full bg-emerald shadow-[0_0_8px_rgba(34,197,94,0.8)]">
+</span>Скачать</span>
+<h2 class="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-ink">Скачать KovikMC</h2>
+
+</div>
+<div class="reveal-init mt-10 mb-2 inline-flex items-center gap-2.5 rounded-xl bg-[#0E1117] ring-1 ring-violet/25 px-4 py-3 text-sm text-ink-muted" style="animation-delay:40ms">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-clock h-4 w-4 text-violet shrink-0" aria-hidden="true">
+<path d="M12 6v6l4 2">
+</path>
+<circle cx="12" cy="12" r="10">
+</circle>
+</svg>
+
+</div>
+<div class="mt-12 lg:mt-16 max-w-md mx-auto">
+<div class="reveal-init group relative rounded-2xl bg-[#161920] ring-1 ring-[#252A34] p-6 transition-all duration-300 hover:-translate-y-1.5 hover:ring-emerald/40 hover:shadow-[0_24px_60px_-24px_rgba(34,197,94,0.4)]" style="animation-delay:90ms">
+<div class="flex items-start justify-between">
+<span class="grid place-items-center h-12 w-12 rounded-xl bg-[#0B0D10] ring-1 ring-[#252A34] text-ink transition-colors group-hover:text-emerald group-hover:ring-emerald/30">
+<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" class="h-6 w-6">
+<path d="M3 5.479l7.5-1.018v7.226H3V5.479zM3 18.521l7.5 1.018v-7.12H3v6.102zM11.5 4.32L21 3.04v8.248H11.5V4.32zM21 20.96v-8.196H11.5v9.346L21 20.96z">
+</path>
+</svg>
+</span>
+</div>
+<h3 class="mt-4 text-xl font-bold text-ink tracking-tight">Windows (x64)</h3>
+<p class="mt-1 text-sm text-ink-muted">Windows 10 / 11</p>
+<div class="mt-4 flex items-center gap-3 text-[12px] text-ink-faint">
+<span class="inline-flex items-center gap-1.5">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-hard-drive h-3.5 w-3.5" aria-hidden="true">
+<line x1="22" x2="2" y1="12" y2="12">
+</line>
+<path d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z">
+</path>
+<line x1="6" x2="6.01" y1="16" y2="16">
+</line>
+<line x1="10" x2="10.01" y1="16" y2="16">
+</line>
+</svg>≈ 14 МБ</span>
+<span class="text-ink-faint/50">·</span>
+<span class="font-mono truncate max-w-[180px]">KovikMC-Setup-win-x64.exe</span>
+</div>
+<a href="https://github.com/kovikmc/KovikMC/releases/latest" target="_blank" rel="noopener noreferrer" class="mt-5 w-full inline-flex items-center justify-center gap-2 rounded-xl bg-emerald px-4 py-3 text-sm font-semibold text-[#06140B] transition-all hover:bg-[#16A34A] hover:shadow-[0_0_22px_-6px_rgba(34,197,94,0.7)]">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-download h-4 w-4" aria-hidden="true">
+<path d="M12 15V3">
+</path>
+<path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4">
+</path>
+<path d="m7 10 5 5 5-5">
+</path>
+</svg>Скачать</a>
+</div>
+</div>
+</div>
+</section>
+<section id="community" class="relative py-20 lg:py-28">
+<div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+<div class="reveal-init flex flex-col gap-3 items-center text-center" style="animation-delay:0ms">
+<span class="inline-flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.22em] text-emerald/90">
+<span class="h-1 w-1 rounded-full bg-emerald shadow-[0_0_8px_rgba(34,197,94,0.8)]">
+</span>Сообщество</span>
+<h2 class="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-ink">Присоединяйся к игрокам KovikMC</h2>
+<p class="text-base sm:text-lg text-ink-muted max-w-2xl leading-relaxed mx-auto">Новости, тиммейты для P2P-комнат, быстрая помощь и исходный код — всё в наших каналах.</p>
+</div>
+<div class="mt-12 lg:mt-16 grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6">
+<div class="reveal-init group relative overflow-hidden rounded-2xl bg-[#161920] ring-1 ring-[#252A34] p-7 transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_24px_60px_-24px_rgba(88,101,242,0.5)] hover:ring-[#5865F2]/40" style="animation-delay:80ms">
+<div aria-hidden="true" class="absolute -top-20 -right-16 h-56 w-56 rounded-full blur-3xl opacity-0 transition-opacity duration-300 group-hover:opacity-30" style="background:radial-gradient(closest-side, #5865F2, transparent 70%)">
+</div>
+<div class="relative flex items-center gap-3">
+<span class="grid place-items-center h-14 w-14 rounded-2xl bg-[#5865F2]/15 ring-1 ring-[#5865F2]/30 text-[#5865F2]">
+<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" class="h-7 w-7">
+<path d="M20.317 4.369a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.211.375-.444.864-.608 1.249a18.27 18.27 0 0 0-5.487 0 12.6 12.6 0 0 0-.617-1.25.077.077 0 0 0-.079-.036A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.1 13.1 0 0 1-1.872-.892.077.077 0 0 1-.008-.128c.126-.094.252-.192.372-.291a.074.074 0 0 1 .078-.01c3.927 1.793 8.18 1.793 12.061 0a.074.074 0 0 1 .079.009c.12.099.246.198.373.292a.077.077 0 0 1-.006.127 12.3 12.3 0 0 1-1.873.891.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.84 19.84 0 0 0 6.002-3.03.077.077 0 0 0 .032-.056c.5-5.177-.838-9.673-3.549-13.66a.06.06 0 0 0-.031-.028zM8.02 15.331c-1.182 0-2.157-1.085-2.157-2.419 0-1.333.956-2.418 2.157-2.418 1.21 0 2.176 1.094 2.157 2.418 0 1.334-.956 2.419-2.157 2.419zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.418 2.157-2.418 1.21 0 2.176 1.094 2.157 2.418 0 1.334-.946 2.419-2.157 2.419z">
+</path>
+</svg>
+</span>
+<span class="inline-flex items-center rounded-full bg-[#0B0D10] ring-1 ring-[#252A34] px-2.5 py-1 text-[11px] font-medium uppercase tracking-wide text-ink-muted">Discord</span>
+</div>
+<h3 class="relative mt-5 text-2xl font-bold text-ink tracking-tight">Наш Discord</h3>
+<p class="relative mt-2 text-sm text-ink-muted leading-relaxed max-w-md">Новости обновлений, поиск тиммейтов для P2P-комнат, ивенты и общение игроков.</p>
+<a href="https://discord.gg/hUWXHNUZTQ" target="_blank" rel="noopener noreferrer" class="relative mt-6 inline-flex items-center gap-2 rounded-xl bg-[#5865F2] px-5 py-3 text-sm font-semibold text-white transition-all hover:bg-[#4752C4] hover:shadow-[0_0_24px_-6px_rgba(88,101,242,0.7)]">
+<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" class="h-4 w-4">
+<path d="M20.317 4.369a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.211.375-.444.864-.608 1.249a18.27 18.27 0 0 0-5.487 0 12.6 12.6 0 0 0-.617-1.25.077.077 0 0 0-.079-.036A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.1 13.1 0 0 1-1.872-.892.077.077 0 0 1-.008-.128c.126-.094.252-.192.372-.291a.074.074 0 0 1 .078-.01c3.927 1.793 8.18 1.793 12.061 0a.074.074 0 0 1 .079.009c.12.099.246.198.373.292a.077.077 0 0 1-.006.127 12.3 12.3 0 0 1-1.873.891.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.84 19.84 0 0 0 6.002-3.03.077.077 0 0 0 .032-.056c.5-5.177-.838-9.673-3.549-13.66a.06.06 0 0 0-.031-.028zM8.02 15.331c-1.182 0-2.157-1.085-2.157-2.419 0-1.333.956-2.418 2.157-2.418 1.21 0 2.176 1.094 2.157 2.418 0 1.334-.956 2.419-2.157 2.419zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.418 2.157-2.418 1.21 0 2.176 1.094 2.157 2.418 0 1.334-.946 2.419-2.157 2.419z">
+</path>
+</svg>Войти в Discord<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-right h-4 w-4 opacity-80" aria-hidden="true">
+<path d="M7 7h10v10">
+</path>
+<path d="M7 17 17 7">
+</path>
+</svg>
+</a>
+</div>
+<div class="reveal-init group relative overflow-hidden rounded-2xl bg-[#161920] ring-1 ring-[#252A34] p-7 transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_24px_60px_-24px_rgba(229,231,235,0.35)] hover:ring-ink/30" style="animation-delay:160ms">
+<div aria-hidden="true" class="absolute -top-20 -right-16 h-56 w-56 rounded-full blur-3xl opacity-0 transition-opacity duration-300 group-hover:opacity-25" style="background:radial-gradient(closest-side, rgba(229,231,235,0.6), transparent 70%)">
+</div>
+<div class="relative flex items-center gap-3">
+<span class="grid place-items-center h-14 w-14 rounded-2xl bg-white/10 ring-1 ring-white/20 text-ink">
+<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" class="h-7 w-7">
+<path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.382 1.236-3.22-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.838 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222 0 1.606-.014 2.898-.014 3.293 0 .322.216.694.825.576C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12">
+</path>
+</svg>
+</span>
+<span class="inline-flex items-center rounded-full bg-[#0B0D10] ring-1 ring-[#252A34] px-2.5 py-1 text-[11px] font-medium uppercase tracking-wide text-ink-muted">GitHub</span>
+</div>
+<h3 class="relative mt-5 text-2xl font-bold text-ink tracking-tight">GitHub</h3>
+<p class="relative mt-2 text-sm text-ink-muted leading-relaxed max-w-md">Исходный код лаунчера, отчёты об ошибках, идеи и готовые сборки релизов. Open Source.</p>
+<a href="https://github.com/kovikmc/KovikMC" target="_blank" rel="noopener noreferrer" class="relative mt-6 inline-flex items-center gap-2 rounded-xl bg-ink px-5 py-3 text-sm font-semibold text-[#0B0D10] transition-all hover:bg-white hover:shadow-[0_0_24px_-6px_rgba(229,231,235,0.5)]">
+<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" class="h-4 w-4">
+<path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.382 1.236-3.22-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.838 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222 0 1.606-.014 2.898-.014 3.293 0 .322.216.694.825.576C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12">
+</path>
+</svg>Открыть на GitHub<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-right h-4 w-4 opacity-80" aria-hidden="true">
+<path d="M7 7h10v10">
+</path>
+<path d="M7 17 17 7">
+</path>
+</svg>
+</a>
+</div>
+</div>
+</div>
+</section>
+</main>
+<footer class="mt-auto bg-[#0B0D10] border-t border-[#1c2029]">
+<div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pt-14 pb-10">
+<div class="flex flex-col lg:flex-row lg:items-start lg:justify-between gap-8 pb-10 border-b border-[#1c2029]">
+<div class="max-w-sm">
+<div class="flex items-center gap-2.5">
+<span class="relative grid place-items-center rounded-[15%] overflow-hidden" style="width:36px;height:36px;background:linear-gradient(160deg, #1E2227 0%, #14171A 50%, #0D0F12 100%);box-shadow:inset 0 1px 0 rgba(255,255,255,0.06), 0 6px 18px -8px rgba(0,0,0,0.7)" aria-hidden="true">
+<svg width="36" height="36" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+<line x1="13" y1="9" x2="13" y2="31" stroke="#F5F6F7" stroke-width="4.2" stroke-linecap="round">
+</line>
+<line x1="20.5" y1="20" x2="31" y2="9" stroke="#1DBE76" stroke-width="4.2" stroke-linecap="round">
+</line>
+<line x1="20.5" y1="20" x2="32" y2="31" stroke="#F5F6F7" stroke-width="4.2" stroke-linecap="round">
+</line>
+</svg>
+</span>
+<div class="flex items-center gap-2.5">
+<span class="font-extrabold tracking-tight text-ink text-lg">Kovik<span class="text-emerald">MC</span>
+</span>
+</div>
+</div>
+<p class="mt-4 text-sm text-ink-muted leading-relaxed">Один лаунчер — всё под контролем.</p>
+</div>
+<div class="grid grid-cols-2 sm:grid-cols-3 gap-8 sm:gap-12">
+<div>
+<div class="text-[11px] font-semibold uppercase tracking-[0.18em] text-ink-faint mb-3">Навигация</div>
+<div class="flex flex-col gap-2.5">
+<a href="#download" class="text-sm text-ink-muted hover:text-emerald transition-colors inline-flex items-center gap-1.5">Скачать</a>
+<a href="#features" class="text-sm text-ink-muted hover:text-emerald transition-colors inline-flex items-center gap-1.5">Возможности</a>
+<a href="https://discord.gg/hUWXHNUZTQ" target="_blank" rel="noopener noreferrer" class="text-sm text-ink-muted hover:text-emerald transition-colors inline-flex items-center gap-1.5">Discord</a>
+<a href="https://t.me/kovikmc" target="_blank" rel="noopener noreferrer" class="text-sm text-ink-muted hover:text-emerald transition-colors inline-flex items-center gap-1.5">Telegram</a>
+<a href="https://github.com/kovikmc/KovikMC" target="_blank" rel="noopener noreferrer" class="text-sm text-ink-muted hover:text-emerald transition-colors inline-flex items-center gap-1.5">GitHub</a>
+</div>
+</div>
+<div>
+<div class="text-[11px] font-semibold uppercase tracking-[0.18em] text-ink-faint mb-3">Сообщество</div>
+<div class="flex flex-col gap-2.5">
+<a href="https://discord.gg/hUWXHNUZTQ" target="_blank" rel="noopener noreferrer" class="text-sm text-ink-muted hover:text-emerald transition-colors inline-flex items-center gap-1.5">Discord</a>
+<a href="https://t.me/kovikmc" target="_blank" rel="noopener noreferrer" class="text-sm text-ink-muted hover:text-emerald transition-colors inline-flex items-center gap-1.5">Telegram</a>
+<a href="https://github.com/kovikmc/KovikMC" target="_blank" rel="noopener noreferrer" class="text-sm text-ink-muted hover:text-emerald transition-colors inline-flex items-center gap-1.5">GitHub</a>
+<a href="https://github.com/kovikmc/KovikMC/releases" target="_blank" rel="noopener noreferrer" class="text-sm text-ink-muted hover:text-emerald transition-colors inline-flex items-center gap-1.5">Релизы</a>
+</div>
+</div>
+<div>
+<div class="text-[11px] font-semibold uppercase tracking-[0.18em] text-ink-faint mb-3">Язык</div>
+<div class="flex flex-col gap-2.5">
+<div class="inline-flex items-center rounded-full bg-[#0E1117] ring-1 ring-[#252A34] p-0.5 select-none" role="group" aria-label="Language">
+<button type="button" aria-pressed="true" class="relative rounded-full font-semibold uppercase tracking-wider transition-colors duration-200 text-[11px] px-2.5 py-1 text-[#06140B] bg-emerald shadow-[0_0_0_1px_rgba(34,197,94,0.5),0_6px_18px_-8px_rgba(34,197,94,0.7)]">ru</button>
+<button type="button" aria-pressed="false" class="relative rounded-full font-semibold uppercase tracking-wider transition-colors duration-200 text-[11px] px-2.5 py-1 text-ink-muted hover:text-ink">en</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-8 flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+<p class="text-[12px] text-ink-faint">© 2026 KovikMC. Все права защищены.</p>
+<p class="text-[12px] text-ink-faint max-w-2xl md:text-right leading-relaxed">KovikMC не является официальным продуктом Mojang Studios или Microsoft. Minecraft — товарный знак Mojang Studios. Проект распространяется бесплатно и с открытым исходным кодом.</p>
+</div>
+</div>
+</footer>
+<!--$-->
+<!--/$-->
+<script src="/_next/static/chunks/c3f7c53421ff9a6f.js" id="_R_" async="">
+</script>
+<script>(self.__next_f=self.__next_f||[]).push([0])</script>
+<script>self.__next_f.push([1,"1:\"$Sreact.fragment\"\n2:I[81917,[\"/_next/static/chunks/3abc4af3b2381e77.js\"],\"LanguageProvider\"]\n3:I[39756,[\"/_next/static/chunks/2f236954d6a65e12.js\"],\"default\"]\n4:I[37457,[\"/_next/static/chunks/2f236954d6a65e12.js\"],\"default\"]\n5:I[45745,[\"/_next/static/chunks/3abc4af3b2381e77.js\",\"/_next/static/chunks/f91eee9619b4b761.js\"],\"Header\"]\n6:I[80941,[\"/_next/static/chunks/3abc4af3b2381e77.js\",\"/_next/static/chunks/f91eee9619b4b761.js\"],\"Hero\"]\n7:I[57908,[\"/_next/static/chunks/3abc4af3b2381e77.js\",\"/_next/static/chunks/f91eee9619b4b761.js\"],\"Features\"]\n8:I[89364,[\"/_next/static/chunks/3abc4af3b2381e77.js\",\"/_next/static/chunks/f91eee9619b4b761.js\"],\"Download\"]\n9:I[88085,[\"/_next/static/chunks/3abc4af3b2381e77.js\",\"/_next/static/chunks/f91eee9619b4b761.js\"],\"Community\"]\na:I[58211,[\"/_next/static/chunks/3abc4af3b2381e77.js\",\"/_next/static/chunks/f91eee9619b4b761.js\"],\"Footer\"]\nb:I[97367,[\"/_next/static/chunks/2f236954d6a65e12.js\"],\"OutletBoundary\"]\nc:\"$Sreact.suspense\"\ne:I[97367,[\"/_next/static/chunks/2f236954d6a65e12.js\"],\"ViewportBoundary\"]\n10:I[97367,[\"/_next/static/chunks/2f236954d6a65e12.js\"],\"MetadataBoundary\"]\n12:I[68027,[\"/_next/static/chunks/2f236954d6a65e12.js\"],\"default\"]\n:HL[\"/_next/static/chunks/004eeeb12aea8e8e.css\",\"style\"]\n:HL[\"/_next/static/chunks/0909221d54ad7179.css\",\"style\"]\n:HL[\"/_next/static/media/1a099d89ee94ee96-s.p.f6ed4c33.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/media/fba5a26ea33df6a3-s.p.1bbdebe6.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n"])</script>
+<script>self.__next_f.push([1,"0:{\"P\":null,\"b\":\"wUm6fnaFVytgyDEnyqEBY\",\"c\":[\"\",\"\"],\"q\":\"\",\"i\":false,\"f\":[[[\"\",{\"children\":[\"__PAGE__\",{}]},\"$undefined\",\"$undefined\",true],[[\"$\",\"$1\",\"c\",{\"children\":[[[\"$\",\"link\",\"0\",{\"rel\":\"stylesheet\",\"href\":\"/_next/static/chunks/004eeeb12aea8e8e.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\",\"nonce\":\"$undefined\"}],[\"$\",\"link\",\"1\",{\"rel\":\"stylesheet\",\"href\":\"/_next/static/chunks/0909221d54ad7179.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\",\"nonce\":\"$undefined\"}],[\"$\",\"script\",\"script-0\",{\"src\":\"/_next/static/chunks/3abc4af3b2381e77.js\",\"async\":true,\"nonce\":\"$undefined\"}]],[\"$\",\"html\",null,{\"lang\":\"ru\",\"suppressHydrationWarning\":true,\"children\":[\"$\",\"body\",null,{\"className\":\"plus_jakarta_sans_93a0287b-module__SQn-Aq__variable font-sans antialiased bg-background text-foreground min-h-screen flex flex-col\",\"children\":[\"$\",\"$L2\",null,{\"children\":[\"$\",\"$L3\",null,{\"parallelRouterKey\":\"children\",\"error\":\"$undefined\",\"errorStyles\":\"$undefined\",\"errorScripts\":\"$undefined\",\"template\":[\"$\",\"$L4\",null,{}],\"templateStyles\":\"$undefined\",\"templateScripts\":\"$undefined\",\"notFound\":[[[\"$\",\"title\",null,{\"children\":\"404: This page could not be found.\"}],[\"$\",\"div\",null,{\"style\":{\"fontFamily\":\"system-ui,\\\"Segoe UI\\\",Roboto,Helvetica,Arial,sans-serif,\\\"Apple Color Emoji\\\",\\\"Segoe UI Emoji\\\"\",\"height\":\"100vh\",\"textAlign\":\"center\",\"display\":\"flex\",\"flexDirection\":\"column\",\"alignItems\":\"center\",\"justifyContent\":\"center\"},\"children\":[\"$\",\"div\",null,{\"children\":[[\"$\",\"style\",null,{\"dangerouslySetInnerHTML\":{\"__html\":\"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}\"}}],[\"$\",\"h1\",null,{\"className\":\"next-error-h1\",\"style\":{\"display\":\"inline-block\",\"margin\":\"0 20px 0 0\",\"padding\":\"0 23px 0 0\",\"fontSize\":24,\"fontWeight\":500,\"verticalAlign\":\"top\",\"lineHeight\":\"49px\"},\"children\":404}],[\"$\",\"div\",null,{\"style\":{\"display\":\"inline-block\"},\"children\":[\"$\",\"h2\",null,{\"style\":{\"fontSize\":14,\"fontWeight\":400,\"lineHeight\":\"49px\",\"margin\":0},\"children\":\"This page could not be found.\"}]}]]}]}]],[]],\"forbidden\":\"$undefined\",\"unauthorized\":\"$undefined\"}]}]}]}]]}],{\"children\":[[\"$\",\"$1\",\"c\",{\"children\":[[[\"$\",\"$L5\",null,{}],[\"$\",\"main\",null,{\"className\":\"flex-1 flex flex-col\",\"children\":[[\"$\",\"$L6\",null,{}],[\"$\",\"$L7\",null,{}],[\"$\",\"$L8\",null,{}],[\"$\",\"$L9\",null,{}]]}],[\"$\",\"$La\",null,{}]],[[\"$\",\"script\",\"script-0\",{\"src\":\"/_next/static/chunks/f91eee9619b4b761.js\",\"async\":true,\"nonce\":\"$undefined\"}]],[\"$\",\"$Lb\",null,{\"children\":[\"$\",\"$c\",null,{\"name\":\"Next.MetadataOutlet\",\"children\":\"$@d\"}]}]]}],{},null,false,false]},null,false,false],[\"$\",\"$1\",\"h\",{\"children\":[null,[\"$\",\"$Le\",null,{\"children\":\"$Lf\"}],[\"$\",\"div\",null,{\"hidden\":true,\"children\":[\"$\",\"$L10\",null,{\"children\":[\"$\",\"$c\",null,{\"name\":\"Next.Metadata\",\"children\":\"$L11\"}]}]}],[\"$\",\"meta\",null,{\"name\":\"next-size-adjust\",\"content\":\"\"}]]}],false]],\"m\":\"$undefined\",\"G\":[\"$12\",[]],\"S\":true}\n"])</script>
+<script>self.__next_f.push([1,"f:[[\"$\",\"meta\",\"0\",{\"charSet\":\"utf-8\"}],[\"$\",\"meta\",\"1\",{\"name\":\"viewport\",\"content\":\"width=device-width, initial-scale=1\"}],[\"$\",\"meta\",\"2\",{\"name\":\"theme-color\",\"content\":\"#0B0D10\"}],[\"$\",\"meta\",\"3\",{\"name\":\"color-scheme\",\"content\":\"dark\"}]]\n"])</script>
+<script>self.__next_f.push([1,"13:I[27201,[\"/_next/static/chunks/2f236954d6a65e12.js\"],\"IconMark\"]\nd:null\n"])</script>
+<script>self.__next_f.push([1,"11:[[\"$\",\"title\",\"0\",{\"children\":\"KovikMC — Лаунчер Minecraft\"}],[\"$\",\"meta\",\"1\",{\"name\":\"description\",\"content\":\"KovikMC — изолированные сборки, удобное управление модами, офлайн- и Kovik-аккаунты, скины и совместная игра через P2P. Один лаунчер — всё под контролем.\"}],[\"$\",\"meta\",\"2\",{\"name\":\"application-name\",\"content\":\"KovikMC\"}],[\"$\",\"meta\",\"3\",{\"name\":\"author\",\"content\":\"KovikMC Team\"}],[\"$\",\"meta\",\"4\",{\"name\":\"keywords\",\"content\":\"KovikMC,Minecraft launcher,лаунчер Minecraft,Minecraft,P2P,моды,Forge,Fabric,Quilt,Yggdrasil,open source\"}],[\"$\",\"meta\",\"5\",{\"name\":\"creator\",\"content\":\"KovikMC Team\"}],[\"$\",\"meta\",\"6\",{\"name\":\"robots\",\"content\":\"index, follow\"}],[\"$\",\"meta\",\"7\",{\"property\":\"og:title\",\"content\":\"KovikMC — Лаунчер Minecraft\"}],[\"$\",\"meta\",\"8\",{\"property\":\"og:description\",\"content\":\"Изолированные сборки, удобное управление модами, офлайн- и Kovik-аккаунты, скины и совместная игра через P2P. Один лаунчер — всё под контролем.\"}],[\"$\",\"meta\",\"9\",{\"property\":\"og:url\",\"content\":\"https://kovikmc.github.io/\"}],[\"$\",\"meta\",\"10\",{\"property\":\"og:site_name\",\"content\":\"KovikMC\"}],[\"$\",\"meta\",\"11\",{\"property\":\"og:locale\",\"content\":\"ru_RU\"}],[\"$\",\"meta\",\"12\",{\"property\":\"og:locale:alternate\",\"content\":\"en_US\"}],[\"$\",\"meta\",\"13\",{\"property\":\"og:type\",\"content\":\"website\"}],[\"$\",\"meta\",\"14\",{\"name\":\"twitter:card\",\"content\":\"summary_large_image\"}],[\"$\",\"meta\",\"15\",{\"name\":\"twitter:title\",\"content\":\"KovikMC — Minecraft Launcher\"}],[\"$\",\"meta\",\"16\",{\"name\":\"twitter:description\",\"content\":\"Isolated builds, easy mod management, offline and Kovik accounts, skins, and P2P co-op.\"}],[\"$\",\"link\",\"17\",{\"rel\":\"icon\",\"href\":\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cdefs%3E%3ClinearGradient id='bg' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%231E2227'/%3E%3Cstop offset='0.5' stop-color='%2314171A'/%3E%3Cstop offset='1' stop-color='%230D0F12'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='40' height='40' rx='6' fill='url(%23bg)'/%3E%3Cg stroke-width='4.2' stroke-linecap='round' fill='none'%3E%3Cline x1='13' y1='9' x2='13' y2='31' stroke='%23F5F6F7'/%3E%3Cline x1='20.5' y1='20' x2='31' y2='9' stroke='%231DBE76'/%3E%3Cline x1='20.5' y1='20' x2='32' y2='31' stroke='%23F5F6F7'/%3E%3C/g%3E%3C/svg%3E\",\"type\":\"image/svg+xml\"}],[\"$\",\"$L13\",\"18\",{}]]\n"])</script>
+</body>
+</html>
