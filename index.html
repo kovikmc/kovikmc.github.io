@@ -611,11 +611,12 @@
 (function() {
   function mountDonateCard() {
     if (document.getElementById('kovik-donate-card')) return;
-    var ghH3 = Array.from(document.querySelectorAll('h3')).find(function(el) {
-      return el.textContent.trim() === 'GitHub';
+    var ghBtn = Array.from(document.querySelectorAll('a')).find(function(el) {
+      var t = el.textContent.trim();
+      return t.indexOf('Открыть на GitHub') !== -1 || t.indexOf('Open on GitHub') !== -1;
     });
-    if (!ghH3) return;
-    var ghCard = ghH3.closest('div.group');
+    if (!ghBtn) return;
+    var ghCard = ghBtn.parentElement;
     if (!ghCard || !ghCard.parentElement) return;
     var grid = ghCard.parentElement;
 
@@ -656,9 +657,6 @@
     grid.appendChild(card);
   }
 
-  var obs = new MutationObserver(mountDonateCard);
-  obs.observe(document.documentElement, { childList: true, subtree: true });
-  window.addEventListener('load', mountDonateCard);
   setInterval(function() {
     var card = document.getElementById('kovik-donate-card');
     if (!card) { mountDonateCard(); return; }
@@ -670,13 +668,12 @@
     if (desc) desc.textContent = isEn
       ? 'Help support KovikMC development and server infrastructure for multiplayer.'
       : 'Помоги развитию KovikMC и оплате серверов для стабильного мультиплеера.';
-    if (btn && (!btn.dataset.langSet || btn.dataset.lang !== String(isEn))) {
-      btn.dataset.langSet = '1';
+    if (btn && btn.dataset.lang !== String(isEn)) {
       btn.dataset.lang = String(isEn);
       btn.innerHTML = (isEn ? 'Donate via DonationAlerts' : 'Поддержать на DonationAlerts') +
         ' <svg class="h-4 w-4 opacity-90" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg>';
     }
-  }, 500);
+  }, 400);
 })();
 </script>
 </body>
