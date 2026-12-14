@@ -607,5 +607,75 @@
 <script>self.__next_f.push([1,"f:[[\"$\",\"meta\",\"0\",{\"charSet\":\"utf-8\"}],[\"$\",\"meta\",\"1\",{\"name\":\"viewport\",\"content\":\"width=device-width, initial-scale=1\"}],[\"$\",\"meta\",\"2\",{\"name\":\"theme-color\",\"content\":\"#0B0D10\"}],[\"$\",\"meta\",\"3\",{\"name\":\"color-scheme\",\"content\":\"dark\"}]]\n"])</script>
 <script>self.__next_f.push([1,"13:I[27201,[\"/_next/static/chunks/2f236954d6a65e12.js\"],\"IconMark\"]\nd:null\n"])</script>
 <script>self.__next_f.push([1,"11:[[\"$\",\"title\",\"0\",{\"children\":\"KovikMC — Лаунчер Minecraft\"}],[\"$\",\"meta\",\"1\",{\"name\":\"description\",\"content\":\"KovikMC — изолированные сборки, удобное управление модами, офлайн- и Kovik-аккаунты, скины и совместная игра через P2P. Один лаунчер — всё под контролем.\"}],[\"$\",\"meta\",\"2\",{\"name\":\"application-name\",\"content\":\"KovikMC\"}],[\"$\",\"meta\",\"3\",{\"name\":\"author\",\"content\":\"KovikMC Team\"}],[\"$\",\"meta\",\"4\",{\"name\":\"keywords\",\"content\":\"KovikMC,Minecraft launcher,лаунчер Minecraft,Minecraft,P2P,моды,Forge,Fabric,Quilt,Yggdrasil,open source\"}],[\"$\",\"meta\",\"5\",{\"name\":\"creator\",\"content\":\"KovikMC Team\"}],[\"$\",\"meta\",\"6\",{\"name\":\"robots\",\"content\":\"index, follow\"}],[\"$\",\"meta\",\"7\",{\"property\":\"og:title\",\"content\":\"KovikMC — Лаунчер Minecraft\"}],[\"$\",\"meta\",\"8\",{\"property\":\"og:description\",\"content\":\"Изолированные сборки, удобное управление модами, офлайн- и Kovik-аккаунты, скины и совместная игра через P2P. Один лаунчер — всё под контролем.\"}],[\"$\",\"meta\",\"9\",{\"property\":\"og:url\",\"content\":\"https://kovikmc.github.io/\"}],[\"$\",\"meta\",\"10\",{\"property\":\"og:site_name\",\"content\":\"KovikMC\"}],[\"$\",\"meta\",\"11\",{\"property\":\"og:locale\",\"content\":\"ru_RU\"}],[\"$\",\"meta\",\"12\",{\"property\":\"og:locale:alternate\",\"content\":\"en_US\"}],[\"$\",\"meta\",\"13\",{\"property\":\"og:type\",\"content\":\"website\"}],[\"$\",\"meta\",\"14\",{\"name\":\"twitter:card\",\"content\":\"summary_large_image\"}],[\"$\",\"meta\",\"15\",{\"name\":\"twitter:title\",\"content\":\"KovikMC — Minecraft Launcher\"}],[\"$\",\"meta\",\"16\",{\"name\":\"twitter:description\",\"content\":\"Isolated builds, easy mod management, offline and Kovik accounts, skins, and P2P co-op.\"}],[\"$\",\"link\",\"17\",{\"rel\":\"icon\",\"href\":\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cdefs%3E%3ClinearGradient id='bg' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%231E2227'/%3E%3Cstop offset='0.5' stop-color='%2314171A'/%3E%3Cstop offset='1' stop-color='%230D0F12'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='40' height='40' rx='6' fill='url(%23bg)'/%3E%3Cg stroke-width='4.2' stroke-linecap='round' fill='none'%3E%3Cline x1='13' y1='9' x2='13' y2='31' stroke='%23F5F6F7'/%3E%3Cline x1='20.5' y1='20' x2='31' y2='9' stroke='%231DBE76'/%3E%3Cline x1='20.5' y1='20' x2='32' y2='31' stroke='%23F5F6F7'/%3E%3C/g%3E%3C/svg%3E\",\"type\":\"image/svg+xml\"}],[\"$\",\"$L13\",\"18\",{}]]\n"])</script>
+<script>
+(function() {
+  function mountDonateCard() {
+    if (document.getElementById('kovik-donate-card')) return;
+    var ghLink = document.querySelector('a[href*="https://github.com"]');
+    if (!ghLink) return;
+    var ghCard = ghLink.closest('div');
+    if (!ghCard || !ghCard.parentElement) return;
+    var grid = ghCard.parentElement;
+
+    grid.style.display = 'grid';
+    grid.style.gridTemplateColumns = 'repeat(auto-fit, minmax(280px, 1fr))';
+    grid.style.gap = '24px';
+
+    var card = ghCard.cloneNode(true);
+    card.id = 'kovik-donate-card';
+
+    var badge = card.querySelector('span.rounded-full');
+    if (badge) badge.textContent = 'DonationAlerts';
+
+    var iconBox = card.querySelector('span.grid');
+    if (iconBox) {
+      iconBox.style.color = '#F57C00';
+      iconBox.innerHTML = '<svg class="h-7 w-7" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>';
+    }
+
+    var isEn = document.documentElement.lang === 'en';
+    var h3 = card.querySelector('h3');
+    if (h3) h3.textContent = isEn ? 'Support the project' : 'Поддержать проект';
+
+    var desc = card.querySelector('p');
+    if (desc) desc.textContent = isEn
+      ? 'Help support KovikMC development and server infrastructure for multiplayer.'
+      : 'Помоги развитию KovikMC и оплате серверов для стабильного мультиплеера.';
+
+    var btn = card.querySelector('a');
+    if (btn) {
+      btn.href = 'https://www.donationalerts.com/r/kanzy_dev';
+      btn.style.backgroundColor = '#F57C00';
+      btn.style.color = '#ffffff';
+      btn.innerHTML = (isEn ? 'Donate via DonationAlerts' : 'Поддержать на DonationAlerts') +
+        ' <svg class="h-4 w-4 opacity-90" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg>';
+    }
+
+    grid.appendChild(card);
+  }
+
+  var obs = new MutationObserver(mountDonateCard);
+  obs.observe(document.documentElement, { childList: true, subtree: true });
+  window.addEventListener('load', mountDonateCard);
+  setInterval(function() {
+    var card = document.getElementById('kovik-donate-card');
+    if (!card) { mountDonateCard(); return; }
+    var isEn = document.documentElement.lang === 'en';
+    var h3 = card.querySelector('h3');
+    var desc = card.querySelector('p');
+    var btn = card.querySelector('a');
+    if (h3) h3.textContent = isEn ? 'Support the project' : 'Поддержать проект';
+    if (desc) desc.textContent = isEn
+      ? 'Help support KovikMC development and server infrastructure for multiplayer.'
+      : 'Помоги развитию KovikMC и оплате серверов для стабильного мультиплеера.';
+    if (btn && !btn.dataset.langSet || btn.dataset.lang !== String(isEn)) {
+      btn.dataset.langSet = '1';
+      btn.dataset.lang = String(isEn);
+      btn.innerHTML = (isEn ? 'Donate via DonationAlerts' : 'Поддержать на DonationAlerts') +
+        ' <svg class="h-4 w-4 opacity-90" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg>';
+    }
+  }, 500);
+})();
+</script>
 </body>
 </html>
