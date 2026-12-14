@@ -611,9 +611,7 @@
 (function() {
   function mountDonateCard() {
     if (document.getElementById('kovik-donate-card')) return;
-    var ghLink = document.querySelector('a[href*="https://github.com"]');
-    if (!ghLink) return;
-    var ghCard = ghLink.closest('div');
+    var ghH3 = Array.from(document.querySelectorAll('h3')).find(function(el) { return el.textContent.trim() === 'GitHub'; }); if (!ghH3) return; var ghCard = ghH3.closest('div');
     if (!ghCard || !ghCard.parentElement) return;
     var grid = ghCard.parentElement;
 
