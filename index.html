@@ -611,7 +611,11 @@
 (function() {
   function mountDonateCard() {
     if (document.getElementById('kovik-donate-card')) return;
-    var ghH3 = Array.from(document.querySelectorAll('h3')).find(function(el) { return el.textContent.trim() === 'GitHub'; }); if (!ghH3) return; var ghCard = ghH3.closest('div');
+    var ghH3 = Array.from(document.querySelectorAll('h3')).find(function(el) {
+      return el.textContent.trim() === 'GitHub';
+    });
+    if (!ghH3) return;
+    var ghCard = ghH3.closest('div.group');
     if (!ghCard || !ghCard.parentElement) return;
     var grid = ghCard.parentElement;
 
@@ -666,7 +670,7 @@
     if (desc) desc.textContent = isEn
       ? 'Help support KovikMC development and server infrastructure for multiplayer.'
       : 'Помоги развитию KovikMC и оплате серверов для стабильного мультиплеера.';
-    if (btn && !btn.dataset.langSet || btn.dataset.lang !== String(isEn)) {
+    if (btn && (!btn.dataset.langSet || btn.dataset.lang !== String(isEn))) {
       btn.dataset.langSet = '1';
       btn.dataset.lang = String(isEn);
       btn.innerHTML = (isEn ? 'Donate via DonationAlerts' : 'Поддержать на DonationAlerts') +
